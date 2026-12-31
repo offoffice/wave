@@ -9,11 +9,8 @@ body{margin:0;background:#fff}main{display:grid;grid-template-columns:repeat(aut
 button{display:none}
 @media(max-width:700px){
 main{grid-template-columns:1fr}[data-zwei] main{grid-template-columns:1fr 1fr}
-/* Der Streifen hinter der Pill führt die Farben der ersten Cover fort, damit sie keine Nummer verdeckt. */
-body{padding-top:calc(56px + env(safe-area-inset-top));background:linear-gradient(#628a91,#628a91) 0 0/100% 80px no-repeat #fff}
-[data-zwei] body{background:linear-gradient(90deg,#628a91 50%,#c3a493 50%) 0 0/100% 80px no-repeat #fff}
-button{position:fixed;z-index:1;top:calc(12px + env(safe-area-inset-top));right:12px;display:grid;place-items:center;height:44px;padding:0 18px;border:0;border-radius:22px;background:#cdcdcd;color:#000;font:16px/1 Arial,Helvetica,sans-serif;cursor:pointer;transition:transform .25s,visibility .25s}
-button[data-aus]{transform:translateY(-72px);visibility:hidden}button:focus-visible{outline:3px solid #000;outline-offset:2px}}
+button{position:fixed;z-index:1;bottom:calc(12px + env(safe-area-inset-bottom));right:12px;display:grid;place-items:center;height:44px;padding:0 18px;border:0;border-radius:22px;background:#cdcdcd;color:#000;font:16px/1 Arial,Helvetica,sans-serif;cursor:pointer;transition:transform .25s,visibility .25s}
+button[data-aus]{transform:translateY(calc(72px + env(safe-area-inset-bottom)));visibility:hidden}button:focus-visible{outline:3px solid #000;outline-offset:2px}}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
 main{overflow:hidden}a,img{display:block}a{margin:0 -1px -1px 0}img{width:100%;height:auto;aspect-ratio:1}
 a:focus-visible{outline:3px solid #000;outline-offset:-3px}
