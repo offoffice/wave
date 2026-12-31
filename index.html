@@ -6,16 +6,10 @@
 <style>
 :root{color-scheme:only light}
 body{margin:0;background:#fff}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(300px,32vw),1fr))}
-button{display:none}
-@media(max-width:700px){
-main{grid-template-columns:1fr}[data-zwei] main{grid-template-columns:1fr 1fr}
-button{position:fixed;z-index:1;bottom:calc(12px + env(safe-area-inset-bottom));right:12px;display:grid;place-items:center;height:44px;padding:0 18px;border:0;border-radius:22px;background:#cdcdcd;color:#000;font:16px/1 Arial,Helvetica,sans-serif;cursor:pointer;transition:transform .25s,visibility .25s}
-button[data-aus]{transform:translateY(calc(72px + env(safe-area-inset-bottom)));visibility:hidden}button:focus-visible{outline:3px solid #000;outline-offset:2px}}
-@media(prefers-reduced-motion:reduce){button{transition:none}}
+@media(max-width:700px){main{grid-template-columns:1fr 1fr}}
 main{overflow:hidden}a,img{display:block}a{margin:0 -1px -1px 0}img{width:100%;height:auto;aspect-ratio:1}
 a:focus-visible{outline:3px solid #000;outline-offset:-3px}
 </style></head><body>
-<button type="button" id="spalten">Small</button>
 <main>
 <a href="https://open.spotify.com/playlist/4wwVNSu1A9ZWSxi9cVqxH8" target="_blank" rel="noopener"><img src="cover/1.jpg" alt="WAVE 1: Berliner Straßenrap" width="1200" height="1200"></a>
 <a href="https://open.spotify.com/playlist/633W6HFUX9zwHHQQ99rk8T" target="_blank" rel="noopener"><img src="cover/2.jpg" alt="WAVE 2: Straßenrap aus Frankfurt und Offenbach" width="1200" height="1200"></a>
@@ -34,11 +28,6 @@ a:focus-visible{outline:3px solid #000;outline-offset:-3px}
 <a href="kaputtes-spielzeug/"><img src="cover/15.jpg" alt="WAVE 15: Experimental Pop mit einfachen Mitteln" width="1200" height="1200"></a>
 </main>
 <script>
-const root=document.documentElement,pill=document.querySelector('#spalten');
-const setze=(zwei)=>{root.toggleAttribute('data-zwei',zwei);pill.textContent=zwei?'Large':'Small'};
-try{setze(localStorage.waveSpalten==='2')}catch{}
-pill.onclick=()=>{const zwei=!root.hasAttribute('data-zwei'),y=scrollY/root.scrollHeight;setze(zwei);scrollTo(0,y*root.scrollHeight);try{localStorage.waveSpalten=zwei?'2':'1'}catch{}};
-let alt=scrollY;addEventListener('scroll',()=>{const y=Math.max(0,scrollY);if(Math.abs(y-alt)<6&&y>5)return;pill.toggleAttribute('data-aus',y>alt&&y>5);alt=y},{passive:true});
 // Am Handy öffnet der Link von selbst die Spotify-App. Am Rechner erst die App versuchen; meldet sie sich nicht, bleibt der neue Tab.
 if(matchMedia('(hover:hover) and (pointer:fine)').matches)for(const a of document.querySelectorAll('a[target]'))a.onclick=(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
 let there=false;const seen=()=>{there=true};addEventListener('blur',seen,{once:true});location.href='spotify:playlist:'+a.href.split('/').at(-1).split('?')[0];
