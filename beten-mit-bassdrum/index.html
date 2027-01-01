@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#14 Spiritualität in der elektronischen Tanzmusik</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 14"><span class="schmal">Episode 14</span><span class="breit">#14 Spiritualität in der elektronischen Tanzmusik</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 14">14</span></div><h1>Spiritualität in der elektronischen Tanzmusik</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>Elektronische Tanzmusik gilt oft als reine Maschinenmusik. Viele Musiker:innen verbinden mit ihr jedoch religiöse oder rituelle Erfahrungen. Die Mittel ähneln sich: gleichförmige Rhythmen, lange Dauer, große Lautstärke und eine Gruppe, die sich gemeinsam bewegt. Wie entstehen solche Erfahrungen, und was verstehen die Beteiligten selbst darunter?</p>
@@ -113,7 +113,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </ol></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Gospel und House in Detroit"><figure class="quer an"><img src="bilder/1.jpg" alt="Robert Hood, 2009" width="1200" height="900" loading="lazy"><figcaption>Robert Hood, 2009</figcaption></figure></div></div>
-<p class="info">1/7</p>
 <h2>Gospel und House in Detroit</h2>
 <div class="text"><p>In Detroit ist die Verbindung von christlicher Musik und Clubmusik besonders eng. Gospelstimmen, Prediger und Chöre stehen über House-Rhythmen, und einige der Beteiligten verstehen die Arbeit am DJ-Pult selbst als eine Form des Predigens.</p>
 <p><span class="n">Terrence Parker</span> hat seit 1988 mehr als hundert Aufnahmen veröffentlicht. Bekannt ist er auch als <span class="n">Telephone Man</span>, weil er beim Auflegen einen Telefonhörer statt eines Kopfhörers benutzt (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). <span class="n">Robert Hood</span> prägte den Minimal Techno, eine auf wenige Elemente reduzierte Form des Techno, und betreibt seit 2016 mit seiner Tochter <span class="n">Lyric</span> das Projekt <span class="n">Floorplan</span> (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). <span class="n">Dames Brown</span> sind <span class="n">Athena Johnson</span>, <span class="n">Teresa Marbury</span> und <span class="n">LaRae Starr</span>. Gefördert hat sie der Musiker <span class="n">Amp Fiddler</span>, der starb, bevor das Debütalbum erschien (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -132,7 +131,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Ein Mythos über den Sklavenhandel"><figure class="quer an"><img src="bilder/2.jpg" alt="Helena Hauff in Barcelona, 2016" width="1200" height="798" loading="lazy"><figcaption>Helena Hauff in Barcelona, 2016</figcaption></figure></div></div>
-<p class="info">2/7</p>
 <h2>Ein Mythos über den Sklavenhandel</h2>
 <div class="text"><p>Das Detroiter Duo <span class="n">Drexciya</span> erfand in den Neunzigern einen Mythos. Darin bilden die Nachkommen versklavter Frauen, die auf der Atlantiküberfahrt über Bord geworfen wurden, ein freies Volk unter Wasser. Aus einer Geschichte der Gewalt wird eine Geschichte des Überlebens. Erzählt wird sie über Plattentexte, Titel und Grafiken.</p>
 <p><span class="n">James Stinson</span> und <span class="n">Gerald Donald</span> blieben als <span class="n">Drexciya</span> lange anonym. <span class="n">Stinson</span> starb 2002, der große Einfluss des Duos wurde vielen erst danach bewusst (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). Bei <span class="n">Karen Gwyer</span>, die live improvisiert und Ergebnisse in die Studioarbeit übernimmt (<a href="#kapitel-2-track-2">Track&nbsp;2</a>), und bei <span class="n">Helena Hauff</span>, die bewusst mit wenigen Geräten arbeitet (<a href="#kapitel-2-track-3">Track&nbsp;3</a>), ziehen Kritiken den Vergleich ausdrücklich. Einen religiösen Anspruch erheben beide nicht. Sie führen vor allem die Klangsprache weiter.</p>
@@ -151,7 +149,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="2 Bilder: Rave als spirituelle Erfahrung"><figure class="an"><img src="bilder/3.jpg" alt="Genesis P-Orridge, 2008" width="1190" height="1200" loading="lazy"><figcaption>Genesis P-Orridge, 2008</figcaption><span class="zaehler" aria-hidden="true">1/2</span></figure><figure class="quer"><img src="bilder/3-0-1.jpg" alt="James Brown, 1973" width="1200" height="802" loading="lazy"><figcaption>James Brown, 1973</figcaption><span class="zaehler" aria-hidden="true">2/2</span></figure></div></div>
-<p class="info">3/7</p>
 <h2>Rave als spirituelle Erfahrung</h2>
 <div class="text"><p>Zum Rave gehört seit den Anfängen die Vorstellung, dass gemeinsames Tanzen mehr ist als Unterhaltung. Manche sprachen von Ritualen, andere von Heilung. Wieder andere hielten jede Erklärung für überflüssig: Das Tanzen selbst genüge, um sich verbunden zu fühlen.</p>
 <p><span class="n">Psychick Warriors ov Gaia</span> aus Tilburg kamen vom Industrial, einer geräuschhaften, oft düsteren elektronischen Musik. Zwei Mitglieder standen dem Netzwerk um <span class="n">Genesis P-Orridge</span> nahe, das sich mit Magie beschäftigte. Ein Mitglied betonte später, Drogen oder Magie seien nicht die Methode der Gruppe gewesen (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Eris Drew</span> verbindet mit dem Motherbeat die Vorstellung, dass Rhythmus heilen kann (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). Mit ihrer Partnerin <span class="n">Octo Octa</span> veröffentlichte sie 2018 eine gemeinsame Platte namens <i>Devotion</i>, Hingabe (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -170,7 +167,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="2 Bilder: Dub-Techno: Reduktion und Hall"><figure class="hoch an"><img src="bilder/4.jpg" alt="Space Afrika" width="939" height="1200" loading="lazy"><figcaption>Space Afrika</figcaption><span class="zaehler" aria-hidden="true">1/2</span></figure><figure class="quer"><img src="bilder/4-0-1.jpg" alt="Moritz von Oswald, 2010" width="1200" height="798" loading="lazy"><figcaption>Moritz von Oswald, 2010</figcaption><span class="zaehler" aria-hidden="true">2/2</span></figure></div></div>
-<p class="info">4/7</p>
 <h2>Dub-Techno: Reduktion und Hall</h2>
 <div class="text"><p>Dieses Kapitel handelt nicht von Religion im engeren Sinn, sondern von konzentriertem Hören. Dub-Techno entstand in Berlin aus zwei Quellen: Techno aus Detroit und jamaikanischen Platten. Ein einzelner Akkord, Echo und Hall können hier ein ganzes Stück tragen.</p>
 <p><span class="n">Mark Ernestus</span> gründete den Berliner Plattenladen <i>Hard Wax</i>. Mit <span class="n">Moritz von Oswald</span> hörte er auch jamaikanische Platten, die beide genau besprachen. Daraus entstanden <span class="n">Basic Channel</span> (<a href="#kapitel-4-track-1">Track&nbsp;1</a>) und später <span class="n">Rhythm &amp; Sound</span>. Das Trio <span class="n">Purelink</span> aus Chicago verbindet den Ansatz mit Ambient und verträumtem Pop (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">Space Afrika</span> ergänzen Stimmen, Straßengeräusche und Rap. Das Album <i>Honest Labour</i> porträtiert ihre Heimatstadt Manchester (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -189,7 +185,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Perkussion und Heilritual"><figure class="an"><img src="bilder/5.jpg" alt="Stambali-Umzug, Tunesien" width="1200" height="1200" loading="lazy"><figcaption>Stambali-Umzug, Tunesien</figcaption></figure></div></div>
-<p class="info">5/7</p>
 <h2>Perkussion und Heilritual</h2>
 <div class="text"><p>In Tunesien dient die Musik Stambali der Heilung. Lange Dauer und ineinandergreifende Rhythmen gehören dazu. Eine ähnliche Wirkung entsteht, wenn tiefe Bässe aus dem Dubstep auf komplexe Perkussion treffen. Nur bei einer der drei Beteiligten ist der Bezug auch biografisch begründet.</p>
 <p><span class="n">Shackleton</span> gründete mit <span class="n">Appleblim</span> das Label <i>Skull Disco</i>, das nur zehn Platten herausbrachte. <span class="n">Ricardo Villalobos</span> machte aus <i>Blood on My Hands</i> einen fast zwanzig Minuten langen Remix (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). Bei <span class="n">Peverelist</span> beruht die Nähe zu Stambali allein auf der Wirkung der Rhythmen (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">Azu Tiwaline</span> zog in den Süden Tunesiens und arbeitet dort am liebsten allein und ohne Internet. Der Künstlername bedeutet Augen des Windes (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>
@@ -208,7 +203,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-6"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="2 Bilder: Hardcore und Trancetanz"><figure class="hoch an"><img src="bilder/6.jpg" alt="Trancetänzer, Java, 1938" width="943" height="1200" loading="lazy"><figcaption>Trancetänzer, Java, 1938</figcaption><span class="zaehler" aria-hidden="true">1/2</span></figure><figure class="hoch"><img src="bilder/6-0-1.jpg" alt="Maske für den Jathilan" width="900" height="1200" loading="lazy"><figcaption>Maske für den Jathilan</figcaption><span class="zaehler" aria-hidden="true">2/2</span></figure></div></div>
-<p class="info">6/7</p>
 <h2>Hardcore und Trancetanz</h2>
 <div class="text"><p>Harte, übersteuerte Musik kann bedrohlich wirken, sie kann aber auch in Trance versetzen. Auf Java gibt es dafür ein überliefertes Vorbild: Beim Jathilan geraten Tanzende in Trance, nach traditioneller Vorstellung ergreift ein Geist von ihnen Besitz. In Europa entstand um 1990 mit dem Hardcore-Techno eine eigene Form der Überwältigung.</p>
 <p><span class="n">Marc Trauner</span> gehörte in Frankfurt zu den Gründern des Labels <i>Planet Core Productions</i>. <i>We Have Arrived</i>, veröffentlicht als <span class="n">Mescalinum United</span>, war für den Hardcore-Techno prägend (<a href="#kapitel-6-track-1">Track&nbsp;1</a>). <span class="n">Gabber Modus Operandi</span> beziehen sich auf den Jathilan, wie er auf der Straße aufgeführt wird. <span class="n">DJ Kasimyn</span> nahm Unterricht bei einem Gamelan-Meister, <span class="n">Ican Harem</span> ergänzt geschrienen Gesang (<a href="#kapitel-6-track-2">Track&nbsp;2</a>). <span class="n">Tzusing</span> verbindet westliche Clubmusik mit Klängen und Erzählungen aus dem chinesischen Kulturraum (<a href="#kapitel-6-track-3">Track&nbsp;3</a>).</p>
@@ -227,7 +221,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-7"><div class="w">
 <div class="paar kopf">
-<p class="info">7/7</p>
 <h2>Schneller Techno aus Kopenhagen</h2>
 <div class="text"><p>Ob eine Partynacht spirituell sein kann, bleibt eine Frage der Deutung. Was die Kapitel dieser Folge verbindet, findet sich auch im schnellen Techno aus Kopenhagen: Wiederholung, körperliche Verausgabung und das Gefühl, Teil einer Gruppe zu sein. Bekannt machte die Szene das Label <i>Kulør</i> der DJ <span class="n">Courtesy</span>, das 2019 einen eigenen Abend im Berliner Club <i>Berghain</i> erhielt.</p>
 <p>Zu dieser Szene gehören <span class="n">Kasper Marott</span> (<a href="#kapitel-7-track-1">Track&nbsp;1</a>) und <span class="n">Anastasia Kristensen</span> (<a href="#kapitel-7-track-2">Track&nbsp;2</a>). <span class="n">Schacke</span> schrieb mit <i>Kisloty People</i> das Stück, bei dem das Publikum im <i>Berghain</i> sprang und mitsang, obwohl es gerade erst erschienen war. Der Club <i>Kisloty</i> in Sankt Petersburg war selbst organisiert und für viele ein wichtiger Treffpunkt. Er schloss im Mai 2019 (<a href="#kapitel-7-track-3">Track&nbsp;3</a>).</p>

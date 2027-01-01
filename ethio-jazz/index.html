@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#4 Ethio-Jazz und Swinging Addis</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 4"><span class="schmal">Episode 4</span><span class="breit">#4 Ethio-Jazz und Swinging Addis</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 4">4</span></div><h1>Ethio-Jazz und Swinging Addis</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>Um 1970 entstand in Addis Abeba, der Hauptstadt Äthiopiens, innerhalb weniger Jahre eine eigenständige moderne Musik. Sie verband die Fünftonleitern des Landes mit Jazz, Soul und lateinamerikanischen Rhythmen. Für die Zeit hat sich der Name Swinging Addis eingebürgert. Den Begriff Ethio-Jazz prägte <span class="n">Mulatu Astatke</span>, der in London und Boston studiert hatte und das Vibraphon nach Addis Abeba brachte.</p>
@@ -112,7 +112,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 <div class="w folge"><a href="https://open.spotify.com/playlist/2NEGRJ8GhvdvPcRgmxie7K" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Staatliche Orchester, erstes Label"><figure class="an"><img src="bilder/1.jpg" alt="Getatchew Mekurya" width="1200" height="1153" loading="lazy"><figcaption>Getatchew Mekurya</figcaption></figure></div></div>
-<p class="info">1/5</p>
 <h2>Staatliche Orchester, erstes Label</h2>
 <div class="text"><p>Die großen Orchester in Addis Abeba gehörten staatlichen Einrichtungen, etwa der kaiserlichen Leibgarde. Auch Schallplatten durfte laut einem Erlass von 1948 nur eine einzige Institution herausbringen, ein Theater. 1969 setzte sich der Plattenhändler <span class="n">Amha Eshete</span> darüber hinweg und gründete ein eigenes Label.</p>
 <p><span class="n">Getatchew Mekurya</span> übertrug einen alten Kriegsgesang auf das Saxophon (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). <span class="n">Tilahun Gessesse</span> war der Star des Orchesters der Leibgarde und wurde The Voice genannt (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). <span class="n">Alemayehu Eshete</span> war der erste Künstler des neuen Labels. Als die zweite Single vor dem Laden über Lautsprecher lief, tanzten die Menschen auf der Straße, bis der Verkehr stand (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -131,7 +130,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="2 Bilder: Arrangeure und das Vibraphon"><figure class="an"><img src="bilder/2.jpg" alt="Mulatu Astatke, Utrecht 2017" width="1200" height="1198" loading="lazy"><figcaption>Mulatu Astatke, Utrecht 2017</figcaption><span class="zaehler" aria-hidden="true">1/2</span></figure><figure class="quer"><img src="bilder/2-0-1.jpg" alt="Girma Beyene, 2022" width="1200" height="1052" loading="lazy"><figcaption>Girma Beyene, 2022</figcaption><span class="zaehler" aria-hidden="true">2/2</span></figure></div></div>
-<p class="info">2/5</p>
 <h2>Arrangeure und das Vibraphon</h2>
 <div class="text"><p>Viele Merkmale dieser Musik gehen auf Menschen zurück, die selten im Vordergrund standen: Arrangeure, Pianisten, Bandmitglieder. Sie verbanden äthiopische Fünftonleitern mit Soul, Jazz und lateinamerikanischen Rhythmen und brachten neue Instrumente in die Stadt.</p>
 <p><span class="n">Girma Beyene</span> schrieb Texte, spielte Klavier und arrangierte mehr als sechzig Stücke für andere. Selbst sang er damals nur vier Lieder ein (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). <span class="n">Seyfou Yohannes</span> ist mit <i>Tezeta</i> vertreten, was Erinnerung bedeutet (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). <span class="n">Mulatu Astatke</span> studierte in London und ab 1963 am Berklee College in Boston, brachte Ende der Sechziger das Vibraphon nach Addis Abeba und prägte den Begriff Ethio-Jazz (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -150,7 +148,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Gesang, Klavier und E-Gitarre"><figure class="hoch an"><img src="bilder/3.jpg" alt="Krar-Spieler" width="800" height="1200" loading="lazy"><figcaption>Krar-Spieler</figcaption></figure></div></div>
-<p class="info">3/5</p>
 <h2>Gesang, Klavier und E-Gitarre</h2>
 <div class="text"><p>Die bekannten Namen jener Jahre sind überwiegend männlich, und die meiste Musik kam aus den Tanzorchestern der Hauptstadt. Dieses Kapitel zeigt drei Ausnahmen: eine Sängerin vor einer großen Band, eine Nonne am Klavier und einen Gitarristen aus Asmara in Eritrea, das damals gegen den Willen vieler Menschen zu Äthiopien gehörte.</p>
 <p><span class="n">Bezunesh Bekele</span> sang wie die männlichen Stars bei der Band der Leibgarde. Der Labelgründer <span class="n">Amha Eshete</span> produzierte ihre Platten nicht und nannte das später eines seiner größten Versäumnisse (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Emahoy Tsege Mariam Gebru</span> komponierte für Klavier (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <span class="n">Tewelde Redda</span> spielte E-Gitarre und musste später fliehen (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -169,7 +166,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Der Umbruch von 1974"><figure class="quer an"><img src="bilder/4.jpg" alt="Mahmoud Ahmed, Rudolstadt 2010" width="1200" height="900" loading="lazy"><figcaption>Mahmoud Ahmed, Rudolstadt 2010</figcaption></figure></div></div>
-<p class="info">4/5</p>
 <h2>Der Umbruch von 1974</h2>
 <div class="text"><p>1974 stürzte das Militär den Kaiser. Die Leibgarde und ihr Orchester verschwanden. Einige Musiker arbeiteten in neuen Gruppen weiter, andere wurden verfolgt. Texte, die wie Liebeslieder wirken, konnten nun politisch gemeint sein.</p>
 <p>Aus diesem Jahr stammt eine Aufnahme von <span class="n">Asnaqètch Wèrqu</span>, die seit 1952 auch als erste Schauspielerin Äthiopiens bekannt war (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). <span class="n">Mahmoud Ahmed</span> hatte zwölf Jahre mit der Band der Leibgarde gesungen und machte mit der <span class="n">Ibex Band</span> weiter (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">Ayalew Mesfin</span> besaß einen Club, einen Plattenladen und die <span class="n">Black Lion Band</span>. Wegen regierungskritischer Kassetten wurde er drei Monate inhaftiert, seine Musik blieb dreizehn Jahre verboten (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -188,7 +184,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Exil und Wiederentdeckung"><figure class="an"><img src="bilder/5.jpg" alt="Hailu Mergia, Perth 2025" width="1092" height="1200" loading="lazy"><figcaption>Hailu Mergia, Perth 2025</figcaption></figure></div></div>
-<p class="info">5/5</p>
 <h2>Exil und Wiederentdeckung</h2>
 <div class="text"><p>Unter der Militärregierung galt in Addis Abeba eine nächtliche Ausgangssperre. Musik gab es noch in den großen Hotels, viele Beteiligte gingen schließlich ins Exil. Die Wiederentdeckung kam für manche erst Jahrzehnte später, angestoßen durch neu aufgelegte Platten und Kassetten.</p>
 <p>Die <span class="n">Wallias Band</span> spielte im Hilton während der Ausgangssperre manchmal bis zum Morgen durch (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). 1981 reiste sie in die USA, vier Mitglieder kehrten nicht zurück. Eines davon war der Organist <span class="n">Hailu Mergia</span>. Er arbeitete lange als Taxifahrer in Washington, bis 2013 eine alte Kassette neu erschien (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">Mulatu Astatke</span> nahm 2009 in London mit der jüngeren Gruppe <span class="n">The Heliocentrics</span> auf (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>

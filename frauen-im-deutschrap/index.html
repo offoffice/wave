@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#3 Frauen im Deutschrap</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 3"><span class="schmal">Episode 3</span><span class="breit">#3 Frauen im Deutschrap</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 3">3</span></div><h1>Frauen im Deutschrap</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>Rapperinnen gehören seit den Anfängen zum deutschsprachigen Hip-Hop. <span class="n">Cora E.</span> stand schon 1988 auf der Bühne. Trotzdem wurden Frauen in diesem Genre immer wieder als Ausnahme behandelt. Wir stellen fünfzehn Musikerinnen und Gruppen aus drei Jahrzehnten nebeneinander und schauen, was sie verbindet.</p>
@@ -112,7 +112,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 <div class="w folge"><a href="https://open.spotify.com/playlist/0j87sK7jqHnPSwRQlASA2N" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Die Neunziger: Szene und Charts"><figure class="hoch an"><img src="bilder/1.jpg" alt="Cora E., Weinheim 2005" width="1047" height="1200" loading="lazy"><figcaption>Cora E., Weinheim 2005</figcaption></figure></div></div>
-<p class="info">1/5</p>
 <h2>Die Neunziger: Szene und Charts</h2>
 <div class="text"><p>In den Neunzigern gab es für Rapperinnen zwei Wege, und beide hatten ihren Preis. Anerkennung in der Szene bedeutete selten hohe Verkaufszahlen. Erfolg in den Charts brachte dagegen oft den Vorwurf ein, nicht dazuzugehören.</p>
 <p><span class="n">Cora E.</span> kam in Kiel über Graffiti und Breakdance zum Hip-Hop und stand 1988 erstmals auf der Bühne. Als Vorbild nannte sie die New Yorkerin <span class="n">Roxanne Shanté</span> (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). <span class="n">Sabrina Setlur</span>, zunächst als <span class="n">Schwester S</span> bekannt, wurde 1997 die erste Rapperin auf Platz eins der deutschen Singlecharts (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). <span class="n">Tic Tac Toe</span> verkauften ihr Debüt in großer Zahl, obwohl die Kritik es ablehnte (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -131,7 +130,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Zwei Sprachen, Provokation, Poetry Slam"><figure class="hoch an"><img src="bilder/2.jpg" alt="Lady Bitch Ray, 2022" width="800" height="1200" loading="lazy"><figcaption>Lady Bitch Ray, 2022</figcaption></figure></div></div>
-<p class="info">2/5</p>
 <h2>Zwei Sprachen, Provokation, Poetry Slam</h2>
 <div class="text"><p>Nach den ersten Erfolgen wurden die Ansätze vielfältiger. Die eine rappte in zwei Sprachen, die zweite drehte die Rollen um, die dritte kam von der Lesebühne. Gemeinsam war ihnen, dass die Öffentlichkeit sie nur schwer einordnen konnte.</p>
 <p><span class="n">Aziza A.</span> rappte 1997 auf Deutsch und Türkisch. Das Album kam in den europäischen Weltmusik-Charts auf Platz zwei, was zeigt, wie ungewohnt zweisprachiger Rap damals war (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). Die Sprachwissenschaftlerin <span class="n">Reyhan Şahin</span> übernahm als <span class="n">Lady Bitch Ray</span> die derbe Sprache des männlichen Rap (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). <span class="n">Nina Sonnenberg</span> kam als <span class="n">Fiva</span> ebenso vom Poetry Slam wie vom Hip-Hop (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -151,7 +149,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Haltung, Dialekt und R&amp;B"><figure class="hoch an"><img src="bilder/3.jpg" alt="Sookee, re:publica 2019" width="800" height="1200" loading="lazy"><figcaption>Sookee, re:publica 2019</figcaption></figure></div></div>
-<p class="info">3/5</p>
 <h2>Haltung, Dialekt und R&amp;B</h2>
 <div class="text"><p>In den Zehnerjahren wurde das Feld breiter. Politische Haltung, Mundart und der Rückgriff auf den R&amp;B der Neunziger standen nebeneinander. Ein einzelnes Video im Netz konnte nun genügen, um weit über Deutschland hinaus bekannt zu werden.</p>
 <p><span class="n">Sookee</span> aus Berlin machte Sexismus und Homophobie im Rap zum Thema (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Steff la Cheffe</span> aus Bern kam vom Beatboxing und erreichte mit Berndeutsch die Spitze der Schweizer Hitparade (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <span class="n">Ace Tee</span> aus Hamburg-Jenfeld wurde Ende 2016 bekannt, als eine Kanadierin ihr Video auf Twitter mit <span class="n">TLC</span> verglich. Danach berichtete sogar die <i>Vogue</i> (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -170,7 +167,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Vom Netz an die Spitze der Charts"><figure class="quer an"><img src="bilder/4.jpg" alt="Juju, Rock am Ring 2023" width="1200" height="800" loading="lazy"><figcaption>Juju, Rock am Ring 2023</figcaption></figure></div></div>
-<p class="info">4/5</p>
 <h2>Vom Netz an die Spitze der Charts</h2>
 <div class="text"><p>Ab 2018 erreichten mehrere Rapperinnen ein großes Publikum. Bekannt geworden waren sie über kostenlose Veröffentlichungen, über YouTube oder in einem Duo. 2019 standen zwei von ihnen auf Platz eins.</p>
 <p><span class="n">Haiyti</span> veröffentlichte in hohem Tempo und zunächst oft gratis. Die Kritik lobte das, der kommerzielle Erfolg blieb begrenzt (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). <span class="n">Juju</span> löste sich von <span class="n">SXTN</span> und kam mit dem Album <i>Bling Bling</i> auf Platz drei (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">Shirin David</span> wurde mit ihrem Debüt die erste deutsche Hip-Hop-Musikerin auf Platz eins der Albumcharts. Ihr erster Hit war 2015 eine Neufassung von <span class="n">Setlurs</span> <i>Du liebst mich nicht</i> (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -189,7 +185,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Zugehörigkeit und Provokation"><figure class="hoch an"><img src="bilder/5.jpg" alt="Ikkimel, Southside Festival 2025" width="800" height="1200" loading="lazy"><figcaption>Ikkimel, Southside Festival 2025</figcaption></figure></div></div>
-<p class="info">5/5</p>
 <h2>Zugehörigkeit und Provokation</h2>
 <div class="text"><p>Die jüngsten Stücke verbinden persönliche Erfahrung mit politischen Fragen. Es geht um Rassismus, um Zugehörigkeit und um eine alte Diskussion: Ist es feministisch, die derbe Sprache der Männer zu übernehmen, oder bedient es Klischees? Auffällig ist, wie oft Witz und Umdeutung die Mittel sind.</p>
 <p><span class="n">Ebow</span> aus München verbindet Rap mit melodischem R&amp;B (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">Nashi44</span> aus Berlin-Neukölln antwortet auf die ständige Frage nach der Herkunft (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">Ikkimel</span> setzt fort, was <span class="n">Lady Bitch Ray</span> 2006 begonnen hatte. Auch sie ist Sprachwissenschaftlerin, zu ihren Einflüssen zählt sie <span class="n">Frauenarzt</span> (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>

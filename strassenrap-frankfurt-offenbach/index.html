@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#2 Straßenrap aus Frankfurt und Offenbach</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 2"><span class="schmal">Episode 2</span><span class="breit">#2 Straßenrap aus Frankfurt und Offenbach</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 2">2</span></div><h1>Straßenrap aus Frankfurt und Offenbach</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>Frankfurt und die Nachbarstadt Offenbach haben seit den Neunzigern einen eigenen Straßenrap. Sein wichtigstes Merkmal ist die Mehrsprachigkeit. Wörter aus dem Türkischen, Kurdischen, Arabischen, Bosnischen oder Französischen stehen gleichberechtigt neben deutschen. Der Rap machte diese Mischung bundesweit hörbar.</p>
@@ -112,7 +112,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 <div class="w folge"><a href="https://open.spotify.com/playlist/633W6HFUX9zwHHQQ99rk8T" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Die Neunziger: Ein Stadtteil als Name"><figure class="hoch an"><img src="bilder/1.jpg" alt="Moses Pelham, 2019" width="799" height="1200" loading="lazy"><figcaption>Moses Pelham, 2019</figcaption></figure></div></div>
-<p class="info">1/5</p>
 <h2>Die Neunziger: Ein Stadtteil als Name</h2>
 <div class="text"><p>Anfang der Neunziger wurde in Frankfurt deutschsprachiger Rap zum Geschäft, und zwar ausdrücklich als Musik aus einem bestimmten Stadtteil. Daneben arbeiteten Gruppen in kleinem Rahmen oder in mehreren Sprachen zugleich. Aus diesen drei Linien entstand vieles, was später folgte.</p>
 <p><span class="n">Moses Pelham</span> und <span class="n">Thomas Hofmann</span> gründeten 1993 das <span class="n">Rödelheim Hartreim Projekt</span>. Das Album <i>Direkt aus Rödelheim</i> verkaufte sich ein Jahr später mehr als 160.000 Mal (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). Von der Platte der Crew <span class="n">Konkret Finn</span> wurden zur selben Zeit nur etwa 400 Stück gepresst (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). Die <span class="n">Asiatic Warriors</span> rappten schon früh auf Deutsch, Englisch und Kurdisch. Zwei Mitglieder wurden danach allein bekannt: <span class="n">Azad</span> und <span class="n">D-Flame</span> (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -132,7 +131,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Der strenge Klang der Nullerjahre"><figure class="hoch an"><img src="bilder/2.jpg" alt="Azad, Aschaffenburg 2006" width="900" height="1200" loading="lazy"><figcaption>Azad, Aschaffenburg 2006</figcaption></figure></div></div>
-<p class="info">2/5</p>
 <h2>Der strenge Klang der Nullerjahre</h2>
 <div class="text"><p>In den Nullerjahren klang Rap aus Frankfurt streng und ernst: wenig Melodie, leere Beats, genau gesetzte Silben. Geprägt haben das vor allem <span class="n">Azad</span>, das Label <i>Bozz Music</i> und der Freundeskreis um beide.</p>
 <p><span class="n">Azad</span> wurde in der iranischen Provinz Kurdistan geboren und kam als Flüchtlingskind nach Deutschland. <span class="n">Moses Pelham</span> nahm ihn unter Vertrag. Das vollständig selbst produzierte Album Leben stand nur eine Woche in den Charts und gilt trotzdem als eine der wichtigsten Grundlagen des deutschen Straßenrap (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). <span class="n">Jonesmann</span> aus Bonames sang seine Refrains selbst, was damals selten war (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). Mit Freunden gründete <span class="n">Azad</span> außerdem die Gruppe <span class="n">Warheit</span>, die Rap als politisches Sprachrohr verstand (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -151,7 +149,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Offenbach und die neue Rapsprache"><figure class="quer an"><img src="bilder/3.jpg" alt="Haftbefehl, Mannheim 2020" width="1200" height="800" loading="lazy"><figcaption>Haftbefehl, Mannheim 2020</figcaption></figure></div></div>
-<p class="info">3/5</p>
 <h2>Offenbach und die neue Rapsprache</h2>
 <div class="text"><p>Nach 2010 verschob sich das Zentrum nach Offenbach, und mit ihm die Sprache. Wörter aus dem Deutschen, Türkischen, Kurdischen, Arabischen und Französischen stehen nebeneinander, als gehörten sie zu einer einzigen Sprache. Ein Kreis aus Labels trug diese Mischung weiter.</p>
 <p><span class="n">Haftbefehl</span>, bürgerlich <span class="n">Aykut Anhan</span>, wuchs in der Hochhaussiedlung Mainpark auf. Der Ausdruck Babo wurde 2013 Jugendwort des Jahres (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). Auf dem Label <i>Azzlackz</i> erschienen auch <span class="n">Celo &amp; Abdi</span>, die sich als Kollegen im Callcenter kennengelernt hatten (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). Sie gründeten wiederum ein eigenes Label und holten <span class="n">Olexesh</span> aus Darmstadt, der in Kiew geboren wurde (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -170,7 +167,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Härte, Gesang und Zuzug"><figure class="hoch an"><img src="bilder/4.jpg" alt="Namika, 2018" width="800" height="1200" loading="lazy"><figcaption>Namika, 2018</figcaption></figure></div></div>
-<p class="info">4/5</p>
 <h2>Härte, Gesang und Zuzug</h2>
 <div class="text"><p>Straßenrap aus Frankfurt war lange fast ausschließlich von Männern geprägt. 2015 traten zwei sehr unterschiedliche Musikerinnen hervor. Zugleich zog die Stadt Talente von außerhalb an, die zuerst im Netz auffielen.</p>
 <p><span class="n">Schwesta Ewa</span>, geboren in Koszalin und aufgewachsen in Kiel, arbeitet mit Härte und Provokation (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). <span class="n">Namika</span> wuchs in der Siedlung Goldstein auf und erzählt mit Gesang und Rap von der Geschichte ihrer Familie (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">Nimo</span> wurde in Karlsruhe geboren und durch kurze Videos auf Facebook bekannt. <span class="n">Celo &amp; Abdi</span> nahmen ihn zunächst mit auf Tour und dann unter Vertrag (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -189,7 +185,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Vom Straßenrap zum Pop"><figure class="quer an"><img src="bilder/5.jpg" alt="Capo, 2019" width="1200" height="800" loading="lazy"><figcaption>Capo, 2019</figcaption></figure></div></div>
-<p class="info">5/5</p>
 <h2>Vom Straßenrap zum Pop</h2>
 <div class="text"><p>In der zweiten Hälfte der Zehnerjahre wurde der Klang glatter und melodischer. Die Straßensprache blieb, wurde aber zunehmend gesungen. Zwei Familiengeschichten zeigen, wie eng die Generationen dabei verbunden sind.</p>
 <p><span class="n">Hanybal</span> steht zwischen beiden Phasen: Schon <span class="n">Azad</span> wollte ihn verpflichten, doch <i>Bozz Music</i> löste sich vorher auf. 2013 stellte ihn <span class="n">Haftbefehl</span> als Neuzugang bei <i>Azzlackz</i> vor (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">Capo</span> ist der jüngere Bruder von <span class="n">Haftbefehl</span> (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">reezy</span> ist der Sohn von <span class="n">D-Flame</span>, der einst mit <span class="n">Azad</span> bei den <span class="n">Asiatic Warriors</span> gerappt hatte (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>

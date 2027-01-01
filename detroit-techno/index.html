@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#12 Detroit Techno</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 12"><span class="schmal">Episode 12</span><span class="breit">#12 Detroit Techno</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 12">12</span></div><h1>Detroit Techno</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>Techno stammt aus Detroit, einer von der Autoindustrie geprägten Stadt, die seit Jahrzehnten Arbeitsplätze und Einwohner verlor. Entwickelt haben ihn in den Achtzigern junge schwarze Musiker. Sie hörten nachts im Radio <span class="n">Kraftwerk</span> neben Funk und New Wave, gingen auf selbst organisierte Partys und nahmen mit günstigen Synthesizern und Drumcomputern eigene Stücke auf, oft im Keller oder im Wohnzimmer.</p>
@@ -114,7 +114,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 <div class="w folge"><a href="https://open.spotify.com/playlist/54tZTl3fWyIi5tBRP1ffUV" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Was nachts im Radio lief"><figure class="quer an"><img src="bilder/1.jpg" alt="Kraftwerk, 1976" width="1200" height="646" loading="lazy"><figcaption>Kraftwerk, 1976</figcaption></figure></div></div>
-<p class="info">1/7</p>
 <h2>Was nachts im Radio lief</h2>
 <div class="text"><p>Detroits erste elektronische Platten entstehen 1981 aus einer Mischung von Radio, Mode und Ehrgeiz. Um zehn Uhr abends landet im Radio ein Raumschiff: So inszeniert <span class="n">The Electrifying Mojo</span> seine Sendung. Er arbeitet bei Sendern für ein schwarzes Publikum und spielt trotzdem alles nebeneinander, <span class="n">Parliament</span> und <span class="n">Prince</span>, die <span class="n">B-52's</span> und <span class="n">Kraftwerk</span>. Dazu kommt eine Partyszene, die sich Schüler selbst gebaut haben, mit wechselnden Orten, großen Gärten und leergeräumten Ballsälen.</p>
 <p><span class="n">Kraftwerk</span> gehören zu den Platten, die bei <span class="n">Mojo</span> oft ohne Unterbrechung laufen (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). <span class="n">A Number of Names</span> kommen aus der Partyszene (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). Hinter <span class="n">Cybotron</span> stehen <span class="n">Juan Atkins</span> und <span class="n">Rik Davis</span> (<a href="#kapitel-1-track-3">Track&nbsp;3</a>). <span class="n">Atkins</span> nennt <span class="n">Mojo</span> später als prägend, ebenso <span class="n">Derrick May</span>, <span class="n">Kevin Saunderson</span>, <span class="n">Jeff Mills</span> und <span class="n">Carl Craig</span>.</p>
@@ -133,7 +132,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Ein Label aus dem Keller"><figure class="quer an"><img src="bilder/2-0-1.jpg" alt="Model 500 in Detroit, 2007" width="1200" height="900" loading="lazy"><figcaption>Model 500 in Detroit, 2007</figcaption></figure></div></div>
-<p class="info">2/7</p>
 <h2>Ein Label aus dem Keller</h2>
 <div class="text"><p>Techno hat in Detroit zunächst keine Adresse. Die Stücke entstehen in Kellern und Schlafzimmern, und die Plattenfirmen wollen sie nicht haben. 1985 gründet <span class="n">Juan Atkins</span> deshalb ein eigenes Label, <i>Metroplex</i>. Dort veröffentlichen bald auch Freunde.</p>
 <p><span class="n">Cybotron</span> zerbrechen an einer Geschmacksfrage: <span class="n">Rik Davis</span> zieht es zum Rock, <span class="n">Juan Atkins</span> zu Funk und Bass. <span class="n">Atkins</span> macht als <span class="n">Model 500</span> allein weiter, mit Achtspurgerät, Mischpult, Drumcomputer und einem kleinen Korg im Keller seiner Mutter. Die erste Platte läuft in Chicago besser als zu Hause und gelangt von dort nach England. Zu hören sind beide Seiten (<a href="#kapitel-2-track-1">Track&nbsp;1</a> und <a href="#kapitel-2-track-2">2</a>). <span class="n">Eddie Fowlkes</span> gehört zu den Freunden, deren erste Platte hier erscheint (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -152,7 +150,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Der Hit ohne Bassline"><figure class="an"><img src="bilder/3.jpg" alt="Derrick May" width="1114" height="1200" loading="lazy"><figcaption>Derrick May</figcaption></figure></div></div>
-<p class="info">3/7</p>
 <h2>Der Hit ohne Bassline</h2>
 <div class="text"><p><span class="n">Juan Atkins</span>, <span class="n">Derrick May</span> und <span class="n">Kevin Saunderson</span> kennen sich aus der Schule in Belleville, einem Ort knapp fünfzig Kilometer vor Detroit. <span class="n">May</span> ist der Redner unter ihnen. Studios mag er nicht, denn dort läuft die Uhr mit, und ein Techniker schaut zu. Also arbeitet er im Wohnzimmer. Voreingestellte Klänge verbietet er sich, und seine Geräte sind oft die, über die andere lächeln: ein billiger Yamaha-Synthesizer, einfache Sampler, ein simpler Sequenzer.</p>
 <p>Alle drei Stücke erschienen unter dem Namen <span class="n">Rhythim Is Rhythim</span>. <i>Strings of Life</i> ist der Hit ohne Bassline (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <i>Nude Photo</i> ist das partynahe Stück (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <i>It Is What It Is</i> führt in eine große, kühle Weite (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -171,7 +168,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Big Fun und dunkler Bass"><figure class="hoch an"><img src="bilder/4.jpg" alt="Kevin Saunderson" width="900" height="1200" loading="lazy"><figcaption>Kevin Saunderson</figcaption></figure></div></div>
-<p class="info">4/7</p>
 <h2>Big Fun und dunkler Bass</h2>
 <div class="text"><p><span class="n">Kevin Saunderson</span> wird der Erfolgreichste der drei Freunde aus Belleville. Dabei kommt er als Letzter zur Musik: Erst als er <span class="n">Atkins</span> und <span class="n">May</span> ein halbes Jahr lang an einem einzigen Stück arbeiten sieht, will er es selbst versuchen. Der Sampler, auf dem <i>Big Fun</i> 1988 in England erscheint, sollte zuerst <i>The House Sound of Detroit</i> heißen. Erst <span class="n">Atkins</span>' Stück <a href="https://open.spotify.com/track/7IR4owtYSsJeMlJa7nzVHY" target="_blank" rel="noopener"><i>Techno Music</i></a> brachte den neuen Titel und damit der ganzen Richtung ihren Namen.</p>
 <p><span class="n">Saunderson</span> arbeitet an zwei sehr verschiedenen Dingen. Mit der Sängerin <span class="n">Paris Grey</span> macht er als <span class="n">Inner City</span> Songs, die weltweit in die Charts kommen, erst <i>Big Fun</i> (<a href="#kapitel-4-track-1">Track&nbsp;1</a>), dann <i>Good Life</i> (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). Als <span class="n">Reese</span> veröffentlicht er düstere Clubstücke (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -190,7 +186,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Maskiert gegen die Musikindustrie"><figure class="hoch an"><img src="bilder/5.jpg" alt="Underground Resistance, 2010" width="1059" height="1200" loading="lazy"><figcaption>Underground Resistance, 2010</figcaption></figure></div></div>
-<p class="info">5/7</p>
 <h2>Maskiert gegen die Musikindustrie</h2>
 <div class="text"><p>Ende der Achtziger macht Techno in Europa Karriere, und in Detroit bleibt wenig davon hängen. <span class="n">Mike Banks</span> und <span class="n">Jeff Mills</span> reagieren 1989 mit <span class="n">Underground Resistance</span>. Auftritte gibt es nur mit Sturmhauben: Niemand soll zum Star werden, und niemand soll nach dem Gesicht beurteilt werden. Die Gruppe versteht Musik als Selbsthilfe für eine Stadt, die von der Industrie verlassen wurde.</p>
 <p><span class="n">Mike Banks</span> verbindet auf <span class="n">Galaxy 2 Galaxy</span> Jazzmusiker und Maschinen (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">James Stinson</span> und <span class="n">Gerald Donald</span> erfinden als <span class="n">Drexciya</span> einen Mythos am Meeresgrund (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">Rolando Rocha</span> zeigt als <span class="n">The Aztec Mystic</span>, woher er kommt. Sein Stück führt zu einem Streit mit dem Konzern <i>Sony</i>, den die Kleinen gewinnen (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>
@@ -209,7 +204,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-6"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Ein Mann, drei Namen"><figure class="quer an"><img src="bilder/6.jpg" alt="Carl Craig, 2011" width="1200" height="800" loading="lazy"><figcaption>Carl Craig, 2011</figcaption></figure></div></div>
-<p class="info">6/7</p>
 <h2>Ein Mann, drei Namen</h2>
 <div class="text"><p><span class="n">Carl Craig</span> gehört zur zweiten Generation. Er hört <span class="n">Derrick Mays</span> Radiosendung, probiert zu Hause mit einem Doppelkassettendeck herum und lässt <span class="n">May</span> über einen Bekannten ein Band zukommen. Mit zwanzig ist er mit ihm in London. 1991 gründet <span class="n">Craig</span> das Label <i>Planet E</i>. Namen legt er sich zu wie andere Leute Jacken. Jeder darf etwas anderes, und das schützt vor Erwartungen, auch vor den eigenen.</p>
 <p>Die drei Stücke könnten von drei verschiedenen Leuten sein. Als <span class="n">Innerzone Orchestra</span> stolpert er über einen Jazzbeat (<a href="#kapitel-6-track-1">Track&nbsp;1</a>). Als <span class="n">69</span> klingt er rauer und zugleich gefühlvoller (<a href="#kapitel-6-track-2">Track&nbsp;2</a>). Als <span class="n">Paperclip People</span> lässt er einen Bass aus einer alten Discoplatte immer weiter rollen (<a href="#kapitel-6-track-3">Track&nbsp;3</a>).</p>
@@ -228,7 +222,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-7"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Die Kunst des Weglassens"><figure class="quer an"><img src="bilder/7.jpg" alt="Jeff Mills" width="1200" height="900" loading="lazy"><figcaption>Jeff Mills</figcaption></figure></div></div>
-<p class="info">7/7</p>
 <h2>Die Kunst des Weglassens</h2>
 <div class="text"><p>Was bleibt von Techno übrig, wenn man alles Überflüssige weglässt? Anfang der Neunziger wird daraus eine eigene Richtung. Der Anlass ist auch Ärger über eine Raveszene, die manche für übersättigt und zu kommerziell halten. Weglassen heißt nicht, dass wenig passiert: In einem Rhythmus steckt noch einer, und in dem noch einer.</p>
 <p><span class="n">Jeff Mills</span> (<a href="#kapitel-7-track-1">Track&nbsp;1</a>) und <span class="n">Robert Hood</span> (<a href="#kapitel-7-track-2">Track&nbsp;2</a>) kennen sich von <span class="n">Underground Resistance</span> und gehen 1992 gemeinsam nach New York. <span class="n">Hood</span> vergleicht die Musik mit Bildern, in denen man erst nach langem Hinsehen eine zweite Figur entdeckt. Aus Detroit selbst kommt <span class="n">K-Hand</span> (<a href="#kapitel-7-track-3">Track&nbsp;3</a>).</p>

@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#6 Verbogener Soul-Pop anhand von Connan Mockasin</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 6"><span class="schmal">Episode 6</span><span class="breit">#6 Verbogener Soul-Pop anhand von Connan Mockasin</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 6">6</span></div><h1>Verbogener Soul-Pop anhand von <em>Connan Mockasin</em></h1></header>
 <div class="auftakt paar"><div class="w intro"><p><span class="n">Connan Mockasin</span> kommt aus Te Awanga in Neuseeland und macht einen weichen, verlangsamten Soul-Pop. Stimmen sind verfremdet, und oft bleibt offen, ob ein Lied zärtlich oder komisch gemeint ist. Wir nehmen ihn als Ausgangspunkt und suchen nach den Voraussetzungen dieser Musik.</p>
@@ -112,7 +112,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 <div class="w folge"><a href="https://open.spotify.com/playlist/0qRVAA0jMnHNCxzUkmJ6pW" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="3 Bilder: Soul im Alleingang"><figure class="hoch an"><img src="bilder/1.jpg" alt="Sly Stone, 1973" width="905" height="1200" loading="lazy"><figcaption>Sly Stone, 1973</figcaption><span class="zaehler" aria-hidden="true">1/3</span></figure><figure class="quer"><img src="bilder/1-0-1.jpg" alt="Shuggie Otis" width="1200" height="799" loading="lazy"><figcaption>Shuggie Otis</figcaption><span class="zaehler" aria-hidden="true">2/3</span></figure><figure class="hoch"><img src="bilder/1-0-2.jpg" alt="Syd Barrett, 1967" width="900" height="1200" loading="lazy"><figcaption>Syd Barrett, 1967</figcaption><span class="zaehler" aria-hidden="true">3/3</span></figure></div></div>
-<p class="info">1/5</p>
 <h2>Soul im Alleingang</h2>
 <div class="text"><p>Anfang der Siebziger entstanden mehrere Alben, bei denen Musiker weitgehend allein arbeiteten, Spur für Spur. Möglich machte das die Mehrspurtechnik, hinzu kamen frühe Drumcomputer. Gemeinsam ist den Aufnahmen eine intime, leicht entrückte Stimmung.</p>
 <p><span class="n">Shuggie Otis</span> spielte fast alle Instrumente selbst ein und brauchte dafür drei Jahre (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). <span class="n">Sly Stone</span> nahm in einer Villa in Bel Air eine Spur über der anderen auf (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). <span class="n">Syd Barrett</span> arbeitete unter anderen Bedingungen: <span class="n">Pink Floyd</span> hatten sich 1968 von ihm getrennt, weil er kaum noch auftreten konnte. Beim zweiten Soloalbum halfen dennoch zwei Mitglieder der Band (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -131,7 +130,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Aufnehmen abseits der Industrie"><figure class="hoch an"><img src="bilder/2.jpg" alt="R. Stevie Moore, 2025" width="869" height="1200" loading="lazy"><figcaption>R. Stevie Moore, 2025</figcaption></figure></div></div>
-<p class="info">2/5</p>
 <h2>Aufnehmen abseits der Industrie</h2>
 <div class="text"><p>Wer zu Hause aufnimmt, muss niemanden überzeugen. Für manche war das eine Notlösung, für andere eine Entscheidung gegen das professionelle Studio. Verbreitet wurde die Musik auf Kassetten, per Post oder erst nach dem Tod der Musiker.</p>
 <p><span class="n">R. Stevie Moore</span> wuchs als Sohn eines Studiobassisten in Nashville auf und hielt sich bewusst von dieser Industrie fern. Der eigene Katalog soll rund 400 Alben umfassen (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). <span class="n">Chris Knox</span> arbeitete in Neuseeland bevorzugt zu Hause auf vier Spuren (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). <span class="n">Arthur Russell</span> bewegte sich in New York zwischen Avantgarde und Disco und stellte selten etwas fertig. Als er 1992 an den Folgen von Aids starb, hinterließ er zahlreiche unveröffentlichte Aufnahmen (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -150,7 +148,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Ernst und Scherz zugleich"><figure class="hoch an"><img src="bilder/3.jpg" alt="Ariel Pink, 2010" width="803" height="1200" loading="lazy"><figcaption>Ariel Pink, 2010</figcaption></figure></div></div>
-<p class="info">3/5</p>
 <h2>Ernst und Scherz zugleich</h2>
 <div class="text"><p>Manche Musik lässt offen, ob sie ihr Vorbild verehrt oder sich darüber lustig macht. Diese Haltung prägt auch die Stücke von <span class="n">Connan Mockasin</span>.</p>
 <p><span class="n">Ween</span> arbeiteten schon seit den Achtzigern auf diese Weise (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Connan Mockasin</span> wuchs als <span class="n">Connan Hosford</span> in Te Awanga auf und fertigte als Kind Schuhe aus Schaffell und Motorradreifen an, daher der Name. Das erste Album nahm er nach eigener Aussage aus Albernheit auf, weil seine Mutter ihn gedrängt hatte (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <span class="n">Ariel Pink</span> übertrug zur selben Zeit den Klang jahrelanger Kassettenaufnahmen erstmals in ein professionelles Studio (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -169,7 +166,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Ein Hotelzimmer in Tokio"><figure class="hoch an"><img src="bilder/4.jpg" alt="Charlotte Gainsbourg, Berlin 2022" width="800" height="1200" loading="lazy"><figcaption>Charlotte Gainsbourg, Berlin 2022</figcaption></figure></div></div>
-<p class="info">4/5</p>
 <h2>Ein Hotelzimmer in Tokio</h2>
 <div class="text"><p><span class="n">Connan Mockasins</span> zweites Album <i>Caramel</i> entstand in etwa einem Monat in einem Hotelzimmer in Tokio. Ausgangspunkt war der Klang des Wortes Karamell. Um dieses Album herum lassen sich Verbindungen zu anderen Musiker:innen zeigen, von Paris bis Auckland.</p>
 <p>Für <span class="n">Charlotte Gainsbourg</span> schrieb <span class="n">Mockasin</span> <i>Out of Touch</i> und begleitete sie mit Band auf Tournee (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). Einen verwandten Ansatz verfolgt <span class="n">Unknown Mortal Orchestra</span>: <span class="n">Ruban Nielson</span> hatte in Auckland bei der Punkband <span class="n">The Mint Chicks</span> gespielt und stellte 2010 ein Lied anonym ins Netz (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). Aus dem Hotelzimmer in Tokio stammt <i>I'm the Man, That Will Find You</i> (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -188,7 +184,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Nach dem Album Caramel"><figure class="hoch an"><img src="bilder/5.jpg" alt="Mac DeMarco, Brooklyn 2019" width="1066" height="1200" loading="lazy"><figcaption>Mac DeMarco, Brooklyn 2019</figcaption></figure></div></div>
-<p class="info">5/5</p>
 <h2>Nach dem Album Caramel</h2>
 <div class="text"><p>Nach <i>Caramel</i> verbreiteten sich weiche, leicht verstimmte Klänge auch in Nordamerika und Großbritannien. Gemeinsam ist den Stücken, dass kaum jemand ein großes Studio brauchte: eine Wohnung, ein Mikrofon oder ein geliehener Raum genügten.</p>
 <p><span class="n">Mac DeMarco</span> spielte das Album <i>Salad Days</i> nach langen Tourneen allein in seiner Wohnung in Brooklyn ein (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">Sam Dust</span> sang bei <span class="n">Late of the Pier</span>, die <span class="n">Connan Mockasin</span> mit auf Tournee nahmen. Später nannte er sich <span class="n">LA Priest</span> (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). Gemeinsam nahmen <span class="n">Dust</span> und <span class="n">Mockasin</span> als <span class="n">Soft Hair</span> in Nottingham und Neuseeland ein Album auf, das über fünf Jahre liegen blieb (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>

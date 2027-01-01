@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#8 Asian Underground aus London</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 8"><span class="schmal">Episode 8</span><span class="breit">#8 Asian Underground aus London</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 8">8</span></div><h1><em>Asian Underground</em> aus London</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>In den Neunzigern verbanden in Großbritannien Musiker südasiatischer Herkunft die Musik ihrer Familien mit der Clubmusik ihrer Gegenwart. Bhangra, eine Tanzmusik aus dem Punjab, Filmlieder aus Bollywood und die Trommel Tabla trafen auf Dub, Jungle und Hip-Hop. Eine Sammlung von 1997 gab der Londoner Szene einen Namen: Asian Underground. Ihr bekanntester Treffpunkt war der Clubabend <i>Anokha</i> im <i>Blue Note</i> am Hoxton Square.</p>
@@ -112,7 +112,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 <div class="w folge"><a href="https://open.spotify.com/playlist/3rnFAcpEByxstEgsTY5PWN" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="2 Bilder: Vorläufer: Disco, Pop und Sitar"><figure class="hoch an"><img src="bilder/1.jpg" alt="Sheila Chandra" width="973" height="1200" loading="lazy"><figcaption>Sheila Chandra</figcaption><span class="zaehler" aria-hidden="true">1/2</span></figure><figure class="hoch"><img src="bilder/1-0-1.jpg" alt="Kuljit Bhamra, 2009" width="872" height="1200" loading="lazy"><figcaption>Kuljit Bhamra, 2009</figcaption><span class="zaehler" aria-hidden="true">2/2</span></figure></div></div>
-<p class="info">1/5</p>
 <h2>Vorläufer: Disco, Pop und Sitar</h2>
 <div class="text"><p>Schon lange vor der eigentlichen Szene gab es Verbindungen von südasiatischer Musik und Pop. Sie entstanden unabhängig voneinander, in britischen Familien ebenso wie in Indien. Manche Platten verkauften sich kaum und wurden erst Jahrzehnte später wiederentdeckt.</p>
 <p><span class="n">Mohinder Kaur Bhamra</span> trat sonst bei Hochzeiten und in Sikh-Tempeln auf. Mit ihrem Sohn <span class="n">Kuljit</span> nahm sie 1982 ein Discoalbum auf, das heute als erste Verbindung von Bhangra und elektronischer Tanzmusik auf Albumlänge gilt (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). <span class="n">Monsoon</span> hatten schon 1981 mit <i>Ever So Lonely</i> einen klaren Popsong auf indischen Instrumenten aufgebaut (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). <span class="n">Ananda Shankar</span>, Neffe des Sitarspielers <span class="n">Ravi Shankar</span>, kombinierte in Indien Rockinstrumente und Sitar (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -131,7 +130,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Qawwali, Ragga und Bollywood"><figure class="hoch an"><img src="bilder/2.jpg" alt="Apache Indian" width="800" height="1200" loading="lazy"><figcaption>Apache Indian</figcaption></figure></div></div>
-<p class="info">2/5</p>
 <h2>Qawwali, Ragga und Bollywood</h2>
 <div class="text"><p>Um 1990 erreichten mehrere Mischformen ein größeres Publikum. Die religiöse Musik der Sufis, jamaikanischer Ragga und Filmlieder aus Bollywood wurden neu bearbeitet. Ein Zentrum dafür war Birmingham, wo karibische und südasiatische Gemeinschaften nebeneinander lebten.</p>
 <p><span class="n">Nusrat Fateh Ali Khan</span>, der bekannteste Sänger des Qawwali, arbeitete mit dem Gitarristen <span class="n">Michael Brook</span>. Ein Remix von <span class="n">Massive Attack</span> brachte ihn in britische Clubs (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). <span class="n">Apache Indian</span> wuchs im Birminghamer Stadtteil Handsworth auf und verband Ragga mit Bhangra (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). <span class="n">Bally Sagoo</span> bearbeitete dort Filmlieder aus Bollywood (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -150,7 +148,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Club Anokha und Nation Records"><figure class="hoch an"><img src="bilder/3.jpg" alt="Björk, Paris 2022" width="929" height="1200" loading="lazy"><figcaption>Björk, Paris 2022</figcaption></figure></div></div>
-<p class="info">3/5</p>
 <h2>Club Anokha und Nation Records</h2>
 <div class="text"><p>In London bekam die Szene zwei Anlaufstellen. Im <i>Blue Note</i> am Hoxton Square veranstalteten <span class="n">Talvin Singh</span> und <span class="n">Sweety Kapoor</span> den Clubabend <i>Anokha</i>. Politischer arbeitete das Label <i>Nation Records</i>, gegründet 1988, nachdem größere Firmen abgelehnt hatten.</p>
 <p><span class="n">Björk</span> lernte nach ihrem Umzug nach London <span class="n">Talvin Singh</span> kennen. Über ihn kam die Zusammenarbeit mit einem Filmorchester in Bombay zustande (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Aki Nawaz</span> von <span class="n">Fun-Da-Mental</span> gründete <i>Nation Records</i> gemeinsam mit <span class="n">Kath Canoville</span> (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <span class="n">State of Bengal</span> gehörte zum Umfeld von <i>Anokha</i> (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -169,7 +166,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Das Zentrum der Szene um 1998"><figure class="an"><img src="bilder/4.jpg" alt="Talvin Singh, 2012" width="1200" height="1165" loading="lazy"><figcaption>Talvin Singh, 2012</figcaption></figure></div></div>
-<p class="info">4/5</p>
 <h2>Das Zentrum der Szene um 1998</h2>
 <div class="text"><p>Um 1998 erhielt die Szene öffentliche Anerkennung, 1999 sogar den <i>Mercury Prize</i>. Viele Beteiligte arbeiteten da schon seit Jahren an der Verbindung von Tabla, Dub, Hip-Hop und Jungle. Die Haltungen reichten von weiten, ruhigen Klängen bis zur politischen Kampfansage.</p>
 <p><span class="n">Talvin Singh</span> lernte mit sechzehn in Indien Tabla. Das ausgezeichnete Album entstand auf Okinawa, in Madras und London (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). <span class="n">Joi</span> hatten schon 1983 ein Soundsystem gegründet, das bengalische Musik mit Hip-Hop verband (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">Asian Dub Foundation</span> ging 1993 aus einem Musikkurs hervor und verkaufte in Frankreich 100.000 Platten, bevor England aufmerksam wurde (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -188,7 +184,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Der Weg in die Charts"><figure class="hoch an"><img src="bilder/5.jpg" alt="Nitin Sawhney, 2017" width="900" height="1200" loading="lazy"><figcaption>Nitin Sawhney, 2017</figcaption></figure></div></div>
-<p class="info">5/5</p>
 <h2>Der Weg in die Charts</h2>
 <div class="text"><p>Ende der Neunziger erreichte die Musik ein Massenpublikum. Nicht immer war die ursprüngliche Fassung der Hit, und manchmal lagen Jahre zwischen Veröffentlichung und Erfolg. Inhaltlich blieb die Spannweite groß, von der Liebe zu Schallplatten bis zu Atomtests.</p>
 <p><span class="n">Cornershop</span> kamen durch einen Remix von <span class="n">Fatboy Slim</span> auf Platz eins. Der Bandname greift das Klischee auf, Briten mit indischen Wurzeln betrieben Eckläden (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">Nitin Sawhney</span> reagierte 1999 mit weichem, soulnahem Gesang auf die Atomtests Indiens und Pakistans (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">Panjabi MC</span> musste vier Jahre warten. 2002 verkaufte sich die Single in Deutschland in zwei Tagen über 100.000 Mal (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>

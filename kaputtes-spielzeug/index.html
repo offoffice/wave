@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#15 Experimental Pop mit einfachen Mitteln</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 15"><span class="schmal">Episode 15</span><span class="breit">#15 Experimental Pop mit einfachen Mitteln</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 15">15</span></div><h1>Experimental Pop mit einfachen Mitteln</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>Als Experimental Pop bezeichnet man Musik, die an Liedern festhält, sie aber mit ungewohnten Mitteln umsetzt. Oft sind diese Mittel einfach: Spielzeuginstrumente, Diktiergeräte, Alltagsgeräusche oder Gesang ohne verständlichen Text. Wir gehen vom Duo <span class="n">CocoRosie</span> aus. Die Schwestern <span class="n">Sierra</span> und <span class="n">Bianca Casady</span> nahmen ihr erstes Album 2003 im Badezimmer einer Pariser Wohnung auf, unter anderem mit Spielzeug.</p>
@@ -113,7 +113,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </ol></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Heimaufnahmen mit Spielzeug"><figure class="hoch an"><img src="bilder/1.jpg" alt="Sierra Casady von CocoRosie in Krems" width="800" height="1200" loading="lazy"><figcaption>Sierra Casady von CocoRosie in Krems</figcaption></figure></div></div>
-<p class="info">1/7</p>
 <h2>Heimaufnahmen mit Spielzeug</h2>
 <div class="text"><p>Ein Badezimmer, ein Diktiergerät, ein offenes Fenster: Die einfache Ausstattung war bei diesen Aufnahmen nicht nur ein Mangel. Sie prägte die Entscheidungen beim Komponieren und Aufnehmen. Geräusche, die ein Studio vermeiden würde, gehören zum Klang.</p>
 <p><span class="n">Sierra Casady</span> studierte in Paris Operngesang, als ihre Schwester <span class="n">Bianca</span> sie Anfang 2003 besuchte. Beide hatten sich rund zehn Jahre nicht gesehen. In der Wohnung am Montmartre entstand das erste Album von <span class="n">CocoRosie</span>, aufgenommen im Badezimmer, weil es abgelegen war und gut klang (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). <span class="n">Devendra Banhart</span> nahm einige Lieder bei geöffnetem Fenster auf, sodass die Straße zu hören ist (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). <span class="n">Merrill Garbus</span> nahm als <span class="n">tUnE-yArDs</span> mit einem Diktiergerät auf und verkaufte das Album anfangs auf gebrauchten Kassetten (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -132,7 +131,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Spieluhren und defekte Instrumente"><figure class="hoch an"><img src="bilder/2.jpg" alt="Colleen, 2008" width="916" height="1200" loading="lazy"><figcaption>Colleen, 2008</figcaption></figure></div></div>
-<p class="info">2/7</p>
 <h2>Spieluhren und defekte Instrumente</h2>
 <div class="text"><p>Spieluhren, Spielzeugklaviere und beschädigte Instrumente haben einen eigenen Klang, der sich nur schwer nachahmen lässt. In Philadelphia lagen mehr als tausend defekte Schulinstrumente, für deren Reparatur das Geld fehlte. Das Projekt <i>Broken Orchestra</i> nahm sie auf, und die Aufnahmen stehen seither für neue Musik zur Verfügung.</p>
 <p>Die Französin <span class="n">Cécile Schott</span>, bekannt als <span class="n">Colleen</span>, spielte die Metallzungen alter Spieluhren mit kleinen Hämmern oder den Fingern und bearbeitete die Aufnahmen zu eigenen Stücken (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). <span class="n">Pascal Comelade</span> aus Südfrankreich arbeitet ebenfalls mit Spielzeuginstrumenten. Hier singt dazu <span class="n">PJ Harvey</span> (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). <span class="n">Kate NV</span> nutzte das Archiv des <i>Broken Orchestra</i> und ließ für dasselbe Album Besteck auf den Boden fallen (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -151,7 +149,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Musik unter schwierigen Umständen"><figure class="hoch an"><img src="bilder/3.jpg" alt="The Space Lady in Manchester, 2013" width="919" height="1200" loading="lazy"><figcaption>The Space Lady in Manchester, 2013</figcaption></figure></div></div>
-<p class="info">3/7</p>
 <h2>Musik unter schwierigen Umständen</h2>
 <div class="text"><p>Nicht immer sind einfache Mittel eine freie Entscheidung. Manche Musiker:innen hatten kein Geld, spielten auf der Straße oder verteilten selbst aufgenommene Kassetten. Ein größeres Publikum erreichten sie oft erst Jahrzehnte später.</p>
 <p><span class="n">Susan Dietrich</span>, bekannt als <span class="n">The Space Lady</span>, lebte in den 1970er Jahren in Boston zeitweise von Spenden. Als ihr Mann <span class="n">Joel Dunsany</span> ein gebrauchtes Akkordeon fand, begann sie, in der U-Bahn zu spielen. In San Francisco kam der geflügelte Helm hinzu, der zu ihrem Kennzeichen wurde (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Daniel Johnston</span> arbeitete in Austin bei <i>McDonald's</i> und verteilte dort Kassetten. Bekannter wurde er, als <span class="n">Kurt Cobain</span> ein T-Shirt mit einem seiner Covermotive trug (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <span class="n">Lonnie Holley</span> begann 1979 mit der Kunst, als er Grabsteine für zwei Kinder seiner Schwester aus Gießereiabfällen fertigte. Die Arbeiten sind heute in großen Museen vertreten (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -170,7 +167,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Gesang ohne Worte"><figure class="quer an"><img src="bilder/4.jpg" alt="Björk beim Hurricane Festival, 2003" width="1200" height="886" loading="lazy"><figcaption>Björk beim Hurricane Festival, 2003</figcaption></figure></div></div>
-<p class="info">4/7</p>
 <h2>Gesang ohne Worte</h2>
 <div class="text"><p>Was kann eine Stimme ausdrücken, wenn sie keine Wörter benutzt? Flüstern, Silben, Brummen oder ein Schrei tragen Bedeutung, ohne etwas zu benennen. Dieses Kapitel reicht von 1981 bis 2022, vom Klavier bis zur Bearbeitung am Computer.</p>
 <p><span class="n">Meredith Monk</span> ist Sängerin, Komponistin und Regisseurin und misstraut den Wörtern, obwohl sie viel Lyrik und Philosophie liest. Der Urgroßvater war Kantor, der Großvater Bassbariton, die Mutter sang Werbelieder im Radio (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). <span class="n">Björk</span> sang <i>Gotham Lullaby</i> später selbst mit dem <span class="n">Brodsky Quartet</span>. Für das Album <i>Medúlla</i> arbeitete sie mit der Inuit-Kehlkopfsängerin <span class="n">Tanya Tagaq</span>, mit Chören und Beatboxern (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">Marina Herlop</span> ist klassisch ausgebildet und bearbeitet ihren Gesang inzwischen am Computer (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -189,7 +185,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Neue Wege aus Lateinamerika"><figure class="quer an"><img src="bilder/5.jpg" alt="Juana Molina, 2014" width="1200" height="795" loading="lazy"><figcaption>Juana Molina, 2014</figcaption></figure></div></div>
-<p class="info">5/7</p>
 <h2>Neue Wege aus Lateinamerika</h2>
 <div class="text"><p>Drei Musikerinnen aus Argentinien, Kolumbien und Guatemala haben sich ihre Musik auf Umwegen erarbeitet, über das Fernsehen, die Geologie und das Internet. Anerkennung fanden sie zum Teil zuerst im Ausland. Gemeinsam ist ihnen, dass vertraute Liedformen nur noch in Umrissen zu erkennen sind.</p>
 <p><span class="n">Juana Molina</span> wollte mit dem Fernsehen ihre Musik finanzieren. Als sie wechselte, erwartete das Publikum weiterhin Komik, und die argentinische Kritik lehnte ihr Debüt ab (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">Lucrecia Dalt</span> arbeitete zuvor in einem geotechnischen Unternehmen, das Böden untersucht. Ihre Figur Preta, eine Außerirdische, kann Gesteinsschichten mit der Zunge lesen (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">Mabe Fratti</span> wuchs mit christlicher und klassischer Musik auf, lebt in Mexiko-Stadt und arbeitet mit dem Musiker <span class="n">Hector Tosta</span> zusammen (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>
@@ -208,7 +203,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-6"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Alltagsgeräusche im Pop"><figure class="quer an"><img src="bilder/6.jpg" alt="Tirzah in Linz, 2014" width="1200" height="800" loading="lazy"><figcaption>Tirzah in Linz, 2014</figcaption></figure></div></div>
-<p class="info">6/7</p>
 <h2>Alltagsgeräusche im Pop</h2>
 <div class="text"><p>Ein Staubsauger, ein Instrument aus einem CD-Regal, der Mitschnitt einer Probe: Im Umfeld von <span class="n">Mica Levi</span> werden Alltagsgeräusche zu Popmusik. Dahinter steht eine gründliche Ausbildung. <span class="n">Levi</span> begann mit vier Jahren Geige zu spielen, studierte später Komposition und wurde auch durch Filmmusik bekannt.</p>
 <p>Für <i>Jewellery</i>, das Debütalbum von <span class="n">Micachu &amp; The Shapes</span>, nutzte die Band unter anderem eine umgebaute kleine Gitarre (<a href="#kapitel-6-track-1">Track&nbsp;1</a>). Mit der Sängerin <span class="n">Tirzah</span> arbeitet <span class="n">Levi</span> seit der Jugend zusammen (<a href="#kapitel-6-track-2">Track&nbsp;2</a>). <span class="n">Good Sad Happy Bad</span> heißt die Band seit einem Album von 2015. Grundlage dafür war eine Probe, die der Schlagzeuger <span class="n">Marc Pell</span> mit einem kleinen Gerät mitgeschnitten hatte (<a href="#kapitel-6-track-3">Track&nbsp;3</a>).</p>
@@ -227,7 +221,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-7"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Kopenhagen und Oslo: Konservatorium"><figure class="quer an"><img src="bilder/7.jpg" alt="Smerz in New York, 2026" width="1200" height="800" loading="lazy"><figcaption>Smerz in New York, 2026</figcaption></figure></div></div>
-<p class="info">7/7</p>
 <h2>Kopenhagen und Oslo: Konservatorium</h2>
 <div class="text"><p>In Kopenhagen verbindet eine jüngere Generation einfache Aufnahmeorte mit sehr genauer Bearbeitung am Computer. Viele haben am selben Konservatorium studiert, arbeiten zusammen, fertigen Remixe voneinander an und veröffentlichen teilweise bei denselben Labels. Von den rauen Heimaufnahmen am Anfang der Folge unterscheidet sich das Ergebnis deutlich.</p>
 <p><span class="n">ML Buch</span> arbeitete fünf Jahre an <i>Suntub</i>, drei davon auf dem Land. Gitarrenspuren spielte sie in einem Auto, einem Schwimmbad und einer Sauna ab und nahm den Raumklang neu auf (<a href="#kapitel-7-track-1">Track&nbsp;1</a>). <span class="n">Astrid Sonne</span> singt auf <i>Great Doubt</i> erstmals durchgehend selbst (<a href="#kapitel-7-track-2">Track&nbsp;2</a>). <span class="n">Henriette Motzfeldt</span> von <span class="n">Smerz</span> hat ebenfalls in Kopenhagen studiert. Mit <span class="n">Catharina Stoltenberg</span> bildet sie das Duo (<a href="#kapitel-7-track-3">Track&nbsp;3</a>).</p>

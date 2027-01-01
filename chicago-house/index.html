@@ -51,7 +51,7 @@ nav[data-aus]{opacity:0;visibility:hidden}
 .oben{will-change:transform}.oben[data-aus]{transform:translateY(calc(-64px - env(safe-area-inset-top)));visibility:hidden}
 .oben>:last-child{margin-left:auto}.oben[data-cover] #top{display:none}
 nav a,.oben>*{height:44px;border:0;border-radius:22px;display:grid;place-items:center;color:inherit;font:16px/1 Arial,Helvetica,sans-serif;text-decoration:none;text-shadow:var(--schein);cursor:pointer;pointer-events:auto;background:var(--glas);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
-.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
+.breit{display:none}nav a{flex:1;max-width:60px}.oben>*{padding:0 18px;white-space:nowrap}@media(max-width:359px){.oben>*{padding:0 10px}}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 /* Beim Sprung zu einem Kapitel oder Track bleibt über dem Bild derselbe Rand wie links daneben. */
@@ -66,7 +66,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+.kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
@@ -96,7 +96,7 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
-<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Top"><span class="schmal">Top</span><span class="breit">#10 Chicago House und Acid</span></button><button type="button" id="thema">Dark</button></div>
+<div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 10"><span class="schmal">Episode 10</span><span class="breit">#10 Chicago House und Acid</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 10">10</span></div><h1>Chicago House und Acid</h1></header>
 <div class="auftakt paar"><div class="w intro"><p>House entstand Anfang der Achtziger in Chicago. In den USA hatte sich die Stimmung gegen Disco gewendet: 1979 verbrannten Rockfans bei einem Baseballspiel in der Stadt Discoplatten. In Clubs mit überwiegend schwarzem, lateinamerikanischem und schwulem Publikum lief diese Musik weiter. Vom Club <i>Warehouse</i>, in dem <span class="n">Frankie Knuckles</span> auflegte, soll der Name House stammen.</p>
@@ -112,7 +112,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 <div class="w folge"><a href="https://open.spotify.com/playlist/0wizbKiGkhVJd70sx7BOxu" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Von Disco zu House"><figure class="quer an"><img src="bilder/1.jpg" alt="Jesse Saunders, 2013" width="1200" height="960" loading="lazy"><figcaption>Jesse Saunders, 2013</figcaption></figure></div></div>
-<p class="info">1/5</p>
 <h2>Von Disco zu House</h2>
 <div class="text"><p>1979 verbrannten Rockfans bei einem Baseballspiel in Chicago Discoplatten. In den Clubs der Stadt verschwand die Musik deshalb nicht. Im <i>Warehouse</i> legte <span class="n">Frankie Knuckles</span> für ein überwiegend schwarzes, lateinamerikanisches und schwules Publikum auf. Vom Namen des Clubs soll der Begriff House stammen.</p>
 <p>Aus Discostücken wie dem von <span class="n">First Choice</span> schnitten DJs einzelne Stellen heraus und verlängerten sie (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). Weil in den USA weniger Discoplatten erschienen, spielten sie auch elektronische Musik aus Europa, etwa <span class="n">Klein &amp; M.B.O.</span> aus Mailand (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). Bald nahmen sie mit günstigen Geräten eigene Stücke auf. Das von <span class="n">Jesse Saunders</span> wird häufig als erste House-Platte bezeichnet (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -131,7 +130,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Stimmen und Klavier"><figure class="an"><img src="bilder/2.jpg" alt="Frankie Knuckles, San Francisco 2012" width="1200" height="1099" loading="lazy"><figcaption>Frankie Knuckles, San Francisco 2012</figcaption></figure></div></div>
-<p class="info">2/5</p>
 <h2>Stimmen und Klavier</h2>
 <div class="text"><p>1986 wurde House zunehmend zu Musik mit Songcharakter. Stimmen traten in den Vordergrund, das Klavier kam hinzu. Vorbilder reichten von <span class="n">Prince</span> und <span class="n">Depeche Mode</span> bis zu Gospel und Musical.</p>
 <p><span class="n">Jamie Principle</span> machte aus einem Gedicht für eine Freundin einen Clubhit (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). <span class="n">Farley &quot;Jackmaster&quot; Funk</span> brachte den Stil mit <i>Love Can't Turn Around</i> in die britischen Charts (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). <span class="n">Marshall Jefferson</span> führte das Klavier ein (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -150,7 +148,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Deep House und die Anfänge von Acid"><figure class="an"><img src="bilder/3.jpg" alt="Larry Heard, 2010" width="1200" height="1200" loading="lazy"><figcaption>Larry Heard, 2010</figcaption></figure></div></div>
-<p class="info">3/5</p>
 <h2>Deep House und die Anfänge von Acid</h2>
 <div class="text"><p>Mitte der Achtziger entstanden zwei Richtungen, die bis heute fortwirken. Die eine setzte auf warme, vom Jazz beeinflusste Akkorde und wurde später Deep House genannt. Die andere beruht auf der Roland TB-303, die eigentlich einen Bassisten ersetzen sollte. Bekannt wurde ihr Klang im Club <i>Music Box</i>, wo <span class="n">Ron Hardy</span> Platten schneller und mitunter rückwärts spielte.</p>
 <p><span class="n">Larry Heard</span>, der sich <span class="n">Mr. Fingers</span> nennt, kam vom Schlagzeug und kaufte sich 1984 Synthesizer und Rhythmuscomputer (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Charanjit Singh</span> nutzte die TB-303 bereits 1982 in Bombay für indische Ragas, zunächst fast unbemerkt (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <span class="n">Sleezy D</span> gehört in das Umfeld der <i>Music Box</i>. Das Stück gilt als wohl erstes Acid-Stück auf Schallplatte (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -169,7 +166,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Acid in Chicago und Manchester"><figure class="hoch an"><img src="bilder/4.jpg" alt="A Guy Called Gerald, London 2014" width="847" height="1200" loading="lazy"><figcaption>A Guy Called Gerald, London 2014</figcaption></figure></div></div>
-<p class="info">4/5</p>
 <h2>Acid in Chicago und Manchester</h2>
 <div class="text"><p>1987 bekam der neue Stil einen Namen. Acid entstand, als jemand die Regler der TB-303 veränderte, während sie lief. In Chicago wurde daraus schnell eine eigene Spielart, und auch in Großbritannien nahm man die Musik sofort auf.</p>
 <p><span class="n">DJ Pierre</span>, <span class="n">Spanky</span> und <span class="n">Herb J</span> fanden den Klang als <span class="n">Phuture</span>. <span class="n">Ron Hardy</span> spielte ihr Stück <a href="https://open.spotify.com/track/2aLXJJ2zOsBJlGTxiG0yMi" target="_blank" rel="noopener"><i>Acid Tracks</i></a> an einem Abend viermal in der <i>Music Box</i>. Hier ist die Rückseite der Platte zu hören (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). <span class="n">Armando</span> setzte den Ansatz in Chicago fort (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">A Guy Called Gerald</span> entwickelte in Manchester eine eigene Fassung mit gesampeltem Gesang, die im Club <i>Haçienda</i> zur Hymne wurde (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -188,7 +184,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" role="group" aria-label="Bild: Massenerfolg, Rückkehr und Footwork"><figure class="quer an"><img src="bilder/5.jpg" alt="RP Boo, Chicago 2016" width="1200" height="968" loading="lazy"><figcaption>RP Boo, Chicago 2016</figcaption></figure></div></div>
-<p class="info">5/5</p>
 <h2>Massenerfolg, Rückkehr und Footwork</h2>
 <div class="text"><p>1989 erreichte House aus Chicago ein Massenpublikum. In der Stadt selbst war die Szene Anfang der Neunziger dagegen geschwächt: <span class="n">Ron Hardy</span> war gestorben, andere waren weggezogen. Später wurde die Musik schneller und direkter. Aus Ghetto House entwickelte sich Footwork mit etwa 160 Schlägen pro Minute.</p>
 <p><span class="n">Lil Louis</span> kam mit <i>French Kiss</i> in Großbritannien auf Platz zwei, obwohl die <i>BBC</i> das Stück nicht spielte (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">Dajaé</span> singt auf einem Hit von <span class="n">Curtis Jones</span>, bekannt als <span class="n">Cajmere</span>, der nach Chicago zurückgekehrt war und das Label <i>Cajual</i> gründete (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">RP Boo</span> war Tänzer und DJ, bevor die ersten eigenen Produktionen entstanden (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>
