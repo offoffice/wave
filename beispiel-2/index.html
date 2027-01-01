@@ -56,15 +56,15 @@ nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 @media(min-width:680px){section{padding-top:24px}}
-/* Breite Fenster: Bilder links, Text rechts. Die kürzere Seite bleibt stehen, bis die längere durchgescrollt ist. */
+/* Breite Fenster: Text links, Bilder rechts. Die kürzere Seite bleibt stehen, bis die längere durchgescrollt ist. */
 @media(min-width:900px){
 .w{max-width:1400px;padding-inline:40px}
 .paar{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;align-items:start}
-.paar>*{position:sticky;top:24px;grid-row:1;margin:0}.paar>.text{grid-column:2}
+.paar>*{position:sticky;top:24px;grid-row:1;margin:0}.paar>.text{grid-column:1}.paar>.bild{grid-column:2}
 .paar>.bild{width:min(100%,calc(100vh - 130px))}
-.stueck{margin-top:96px}details{margin-left:calc(50% + 20px)}
+.stueck{margin-top:96px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
-.auftakt>.intro{grid-column:2}.auftakt .toc{margin:0}.auftakt .folge{margin:28px 0 0}}
+.auftakt .toc{margin:0}.auftakt .folge{margin:28px 0 0}}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
 <div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top">Top</button><button type="button" id="thema">Dark</button></div>
