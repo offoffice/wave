@@ -28,6 +28,9 @@ a:focus-visible{outline:3px solid #000;outline-offset:-3px}
 <a href="kaputtes-spielzeug/"><img src="cover/15.jpg" alt="WAVE 15: Experimental Pop mit einfachen Mitteln" width="1200" height="1200"></a>
 </main>
 <script>
+// Wer aus einem Paper zurückkommt, landet an der verlassenen Stelle.
+try{const k='wave-stelle',merken=()=>sessionStorage.setItem(k,scrollY);history.scrollRestoration='manual';scrollTo(0,Number(sessionStorage.getItem(k))||0);
+addEventListener('pagehide',merken);addEventListener('click',merken,true)}catch{}
 // Am Handy öffnet der Link von selbst die Spotify-App. Am Rechner erst die App versuchen; meldet sie sich nicht, bleibt der neue Tab.
 if(matchMedia('(hover:hover) and (pointer:fine)').matches)for(const a of document.querySelectorAll('a[target]'))a.onclick=(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
 let there=false;const seen=()=>{there=true};addEventListener('blur',seen,{once:true});location.href='spotify:playlist:'+a.href.split('/').at(-1).split('?')[0];
