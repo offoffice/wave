@@ -8,11 +8,11 @@
 {let w=0;const fest=()=>{if(w!==innerWidth||matchMedia('(hover:hover)').matches){w=innerWidth;document.documentElement.style.setProperty('--h',innerHeight+'px')}};fest();addEventListener('resize',fest)}</script>
 <style>
 /* --luft: Aufschlag auf jeden Zeilenabstand, weiße Schrift auf Dunkel braucht mehr. */
-:root{color-scheme:only light;--bg:#fff;--bg2:#eee;--ink:#000;--grau:#767676;--glas:#cdcdcd;--schein:none;--an:#000;--auf:#fff;--luft:0;--text:16px}
+:root{color-scheme:only light;--bg:#fff;--bg2:#fff;--ink:#000;--grau:#767676;--glas:#cdcdcd;--schein:none;--an:#000;--auf:#fff;--luft:0;--text:16px}
 :root[data-theme=dark]{color-scheme:only dark;--bg:#202020;--bg2:#2b2b2b;--ink:#fff;--grau:#8c8c8c;--glas:rgb(160 160 160/.12);--schein:0 0 5px #000,0 0 9px #000;--an:#fff;--auf:#000;--luft:.06}
 *{box-sizing:border-box;min-width:0;margin:0}
 html{background:var(--bg)}
-body{padding-bottom:72px;background:var(--bg);color:var(--ink);font:var(--text)/calc(1.36 + var(--luft)) Arial,Helvetica,sans-serif;overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:var(--text)/calc(1.36 + var(--luft)) Arial,Helvetica,sans-serif;overflow-x:clip}
 .w{max-width:640px;margin-inline:auto;padding-inline:20px}
 h2,.toc b,.feld{font-family:"Times New Roman",Times,serif;font-weight:400;line-height:1.05;text-wrap:balance}
 h2{margin:66px 0 78px;font-size:24px;line-height:calc(1 + var(--luft));text-align:center;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:10 4 4;overflow-wrap:break-word}
@@ -56,17 +56,17 @@ nav a{flex:1;max-width:60px}.oben>*{padding:0 18px}
 nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-shadow:0 1px 8px rgb(0 0 0/.22)}
 :root[data-theme=dark] .oben>*{color:#000;text-shadow:none}:root[data-theme=dark] .oben:not([data-cover])>*{background:#cdcdcd}
 @media(min-width:680px){section{padding-top:24px}}
-/* Breite Fenster (vom Nutzer am 01.01.2027 festgelegt): Text links, Bilder rechts, die Kapitel abwechselnd auf Weiß und Hellgrau. */
+/* Breite Fenster (vom Nutzer am 01.01.2027 festgelegt): Text links, Bilder rechts, vor jedem Kapitel eine Linie. */
 @media(min-width:900px){
-body{padding-bottom:0}
+.seite{padding-bottom:0}
 .cover{font-size:min(60px,calc(var(--u)*.1108))}
 .w{max-width:1400px;padding-inline:40px}
 .paar{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;align-items:start}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
 /* Der erste Buchstabe beginnt auf der Höhe der Bildkante. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:132px 0 156px;font-size:48px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
-section{padding:40px 0 96px}section:nth-of-type(even){background:var(--bg2)}
+.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:106px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bottom:40px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
 .auftakt .toc{margin:0}.auftakt .folge{margin:28px 0 0}}
@@ -74,9 +74,23 @@ section{padding:40px 0 96px}section:nth-of-type(even){background:var(--bg2)}
 @media(min-width:900px) and (hover:hover){
 .titel{position:relative;width:fit-content}.spotify{position:absolute;inset:0;align-self:stretch;width:100%;height:100%;margin:0}.spotify::after,.spotify svg{display:none}
 .titel:has(.spotify:hover,.spotify:focus-visible) :is(h3,.von){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}}
+/* Am Ende bleibt die Seite stehen (--halt), die nächsten Folgen gleiten darüber, und sie dunkelt um 10 % ab. */
+.seite{position:sticky;top:var(--halt,auto);z-index:0;padding-bottom:72px;background:var(--bg)}
+.dunkel{position:fixed;inset:0;z-index:1;background:#000;opacity:0;pointer-events:none}
+.mehr{--max:50px;position:relative;z-index:2;overflow:hidden;background:var(--bg2)}.mehr .info{padding-block:22px}
+.kacheln{display:grid}.oben{z-index:3}
+@media(max-width:699px){.kachel:not(:nth-child(2)){display:none}}
+@media(min-width:700px){.kacheln{grid-template-columns:1fr 1fr}}
+@media(min-width:700px) and (max-width:1199px){.kachel:nth-child(3){display:none}}
+@media(min-width:1200px){.mehr{--max:40px}.kacheln{grid-template-columns:repeat(3,1fr)}}
+.kachel{display:block;container-type:inline-size;min-width:0;aspect-ratio:1;margin:0 -1px -1px 0;color:#1d1d1b;text-decoration:none}
+.kachel .c{position:relative;display:block;height:100%;font:min(var(--max),11.08cqw)/.9925 "Times New Roman",Times,serif;letter-spacing:.02em}
+.kachel .k,.kachel .t{position:absolute;left:5.83cqw}.kachel .k{top:4.17cqw;right:5.83cqw;display:flex;justify-content:space-between}.kachel .k>:last-child{margin-right:-.02em}
+.kachel .t{bottom:8.83cqw;max-width:min(8em,88.4cqw)}.kachel em{display:inline-block}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
 </style></head><body>
 <div class="oben" data-cover><a href="../beispiel-uebersicht/">All Episodes</a><button type="button" id="top">Top</button><button type="button" id="thema">Dark</button></div>
+<main class="seite">
 <header class="cover"><div class="kopf"><span aria-hidden="true">wave</span><span class="zahl" aria-label="Ausgabe 5">5</span></div><h1>Dunedin Sound und <em>Flying Nun</em></h1></header>
 <div class="auftakt paar"><div class="w intro"><p>Dunedin ist eine Universitätsstadt im Süden Neuseelands, weit entfernt von den Zentren der Popmusik. Ende der Siebziger entstand dort eine Punkszene, aus der in den folgenden Jahren viele Bands hervorgingen. Ihre Platten erschienen meist bei <i>Flying Nun</i>, einem Label, das der Plattenhändler <span class="n">Roger Shepherd</span> 1981 in Christchurch gründete.</p>
 <p>Der Begriff Dunedin Sound geht auf eine Veröffentlichung von 1982 zurück, auf der vier Bands aus der Stadt vorgestellt wurden. Einheitlich war die Musik nicht. Häufig sind helle Gitarren, monotones Dröhnen und eine einfache Aufnahmetechnik. Viele frühe Platten entstanden mit einem Vierspurgerät. Was aus Geldmangel begann, wurde zum Merkmal: Amerikanische Indie-Bands wie <span class="n">Guided by Voices</span> und <span class="n">Neutral Milk Hotel</span> beriefen sich später auf diese Arbeitsweise.</p>
@@ -185,13 +199,21 @@ section{padding:40px 0 96px}section:nth-of-type(even){background:var(--bg2)}
 <p>Eine verhallte Gitarre zieht sich durch das ganze Lied. Der Aufbau ist einfach, die Stimmung leicht und etwas verträumt. Das Stück verbreitete sich international im Netz. Nach langen Tourneen legte <span class="n">Murray</span> eine mehrjährige Pause ein.</p></div></div>
 <details><summary>Credits</summary><ul><li><a href="https://en.wikipedia.org/wiki/Cruise_Control_(Headless_Chickens_song)">Wikipedia (englisch): Cruise Control</a></li><li><a href="https://en.wikipedia.org/wiki/Headless_Chickens">Wikipedia (englisch): Headless Chickens</a></li><li><a href="https://en.wikipedia.org/wiki/The_Mint_Chicks">Wikipedia (englisch): The Mint Chicks</a></li><li><a href="https://en.wikipedia.org/wiki/Crazy%3F_Yes!_Dumb%3F_No!">Wikipedia (englisch): Crazy? Yes! Dumb? No!</a></li><li><a href="https://en.wikipedia.org/wiki/Ruban_Nielson">Wikipedia (englisch): Ruban Nielson</a></li><li><a href="https://en.wikipedia.org/wiki/Fazerdaze">Wikipedia (englisch): Fazerdaze</a></li><li><a href="https://en.wikipedia.org/wiki/Flying_Nun_Records">Wikipedia (englisch): Flying Nun Records</a></li></ul><p>Fazerdaze, Singapur 2023: Chensiyuan, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0, https://commons.wikimedia.org/wiki/File:1_fazerdaze_singapore_2023.jpg, zugeschnitten</p><p>Headless Chickens, Sydney 2008: YSSYguy at English Wikipedia, CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0, https://commons.wikimedia.org/wiki/File:ChickensHomebake.JPG, zugeschnitten</p><p>The Mint Chicks, Auckland 2006: Flickr user pumicehead / Brent Simpson, CC BY-SA 2.0, https://creativecommons.org/licenses/by-sa/2.0, https://commons.wikimedia.org/wiki/File:Mint_Chicks.jpg, zugeschnitten</p><p>Plattencover: Rechte bei den jeweiligen Labels und Gestaltenden, Quelle: Cover Art Archive oder Label.</p></details>
 </div></section>
+</main>
+<div class="dunkel"></div>
+<aside class="mehr" aria-label="More Episodes" data-nr="5" hidden><p class="info w">More Episodes</p><div class="kacheln"></div></aside>
 <nav aria-label="Chapters" data-aus><a href="#kapitel-1" aria-label="Chapter 1: Punk in Dunedin und Christchurch">1</a><a href="#kapitel-2" aria-label="Chapter 2: Vierspurgerät und kleines Budget">2</a><a href="#kapitel-3" aria-label="Chapter 3: Der Dunedin Sound in drei Varianten">3</a><a href="#kapitel-4" aria-label="Chapter 4: Größere Arrangements, reiner Lärm">4</a><a href="#kapitel-5" aria-label="Chapter 5: Seit 1990: Sampler und Schlafzimmer">5</a></nav>
 <script>{
-const $=(s)=>document.querySelector(s),root=document.documentElement,nav=$('nav'),bar=$('.oben'),cover=$('.cover'),links=[...document.querySelectorAll('nav a')],parts=[...document.querySelectorAll('section')];
-let before=scrollY,turn=before,down=false,still=0,quiet=0,run=0;
+const $=(s)=>document.querySelector(s),root=document.documentElement,nav=$('nav'),bar=$('.oben'),cover=$('.cover'),links=[...document.querySelectorAll('nav a')],parts=[...document.querySelectorAll('section')],seite=$('.seite'),mehr=$('.mehr'),dunkel=$('.dunkel');
+let offen=false,touch=false,rast,before=scrollY,turn=before,down=false,still=0,quiet=0,run=0;
+// Ende der eigentlichen Seite und der Weg, den die Kacheln darüber gleiten.
+const ende=()=>Math.max(0,seite.offsetHeight-innerHeight),weg=()=>Math.min(mehr.offsetHeight,innerHeight);
+const halt=()=>{root.style.setProperty('--halt',Math.min(0,innerHeight-seite.offsetHeight)+'px');mark()};
 const mark=()=>{
 const y=Math.max(0,Math.min(scrollY,root.scrollHeight-innerHeight)),now=performance.now(),onCover=cover.getBoundingClientRect().bottom>innerHeight*0.6;
-nav.toggleAttribute('data-aus',onCover);
+const drueber=y-ende();nav.toggleAttribute('data-aus',onCover||drueber>-2);
+dunkel.style.opacity=weg()?Math.max(0,Math.min(1,drueber/weg()))*.1:0;
+clearTimeout(rast);if(drueber>0)rast=setTimeout(einrasten,120);else offen=false;
 bar.toggleAttribute('data-cover',onCover);
 // Die obere Leiste steht ganz oben auf dem Cover, danach kommt sie nur, wenn von Hand hochgescrollt wird.
 // Erst nach einem deutlichen Stück in eine Richtung, und nicht, wenn nur der Browser seine eigenen Leisten bewegt.
@@ -200,20 +222,33 @@ if(now<still)turn=y;
 if(y<5)bar.removeAttribute('data-aus');else if(now<quiet)bar.setAttribute('data-aus','');else if(Math.abs(y-turn)>(down?10:36))bar.toggleAttribute('data-aus',down);
 before=y;
 let k=-1;parts.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*0.4)k=i});links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
-addEventListener('scroll',mark,{passive:true});addEventListener('resize',()=>{still=performance.now()+300;mark()});mark();
+// Ein kleiner Zug genügt: Dann gleiten die Kacheln von selbst ganz heraus, beim Zurückscrollen ganz hinein.
+const einrasten=()=>{const w=weg(),d=scrollY-ende();if(touch||!w||d<=1)return;if(d>=w-1){offen=true;return}
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+offen=offen?d>w*.9:d>w*.1;fahre(ende()+(offen?w:0),520)};
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',()=>{still=performance.now()+300;halt()});
 // Teleport: weite Wege überspringen, nur das letzte Stück sichtbar scrollen.
-const go=(el)=>{const to=el?Math.min(el.getBoundingClientRect().top+scrollY-(el.matches('.stueck')?24:0),root.scrollHeight-innerHeight):0,way=to-scrollY,near=innerHeight*0.8;quiet=performance.now()+1200;
+const fahre=(to,ms)=>{const from=scrollY,t0=performance.now(),me=++run;const step=()=>{if(me!==run)return;const p=Math.min(1,(performance.now()-t0)/ms);scrollTo({top:from+(to-from)*(1-(1-p)**4),behavior:'instant'});if(p<1)requestAnimationFrame(step);else run++};step();
+// Lässt der Browser Bilder aus, steht die Seite trotzdem am Ziel.
+setTimeout(()=>{if(me===run){run++;scrollTo({top:to,behavior:'instant'})}},ms+100)};
+// Liegen die Kacheln schon über der Seite, steht sie still; das zählt nicht mit.
+const ort=(el)=>Math.min(el.getBoundingClientRect().top+Math.min(scrollY,ende())-(el.matches('.stueck')?24:0),ende());
+const go=(el)=>{const to=el?ort(el):0,way=to-scrollY,near=innerHeight*0.8;quiet=performance.now()+1200;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return scrollTo({top:to,behavior:'instant'});
 if(Math.abs(way)>near)scrollTo({top:to-Math.sign(way)*near,behavior:'instant'});
-const from=scrollY,t0=performance.now(),me=++run;const step=()=>{if(me!==run)return;const p=Math.min(1,(performance.now()-t0)/600);scrollTo({top:from+(to-from)*(1-(1-p)**4),behavior:'instant'});if(p<1)requestAnimationFrame(step);else run++};step();
-// Lässt der Browser Bilder aus, steht die Seite trotzdem am Ziel.
-setTimeout(()=>{if(me===run)scrollTo({top:to,behavior:'instant'})},700)};
+fahre(to,600)};
 // Wer selbst scrollt, unterbricht die Fahrt.
 for(const e of ['wheel','touchstart'])addEventListener(e,()=>{run++;quiet=0},{passive:true});
+addEventListener('touchstart',()=>{touch=true},{passive:true});for(const e of ['touchend','touchcancel'])addEventListener(e,(v)=>{touch=v.touches.length>0;mark()},{passive:true});
 for(const a of document.querySelectorAll('a[href^="#"]'))a.onclick=(e)=>{e.preventDefault();history.replaceState(null,'',a.hash);go($(a.hash))};
 $('#top').onclick=()=>go();
-const jump=()=>{const s=/^#kapitel-\d+(-track-\d+)?$/.test(location.hash)&&$(location.hash);if(s)s.scrollIntoView({behavior:'instant'})};
-addEventListener('hashchange',jump);jump();
+const jump=()=>{const s=/^#kapitel-\d+(-track-\d+)?$/.test(location.hash)&&$(location.hash);if(s)scrollTo({top:ort(s),behavior:'instant'})};
+addEventListener('hashchange',jump);halt();jump();new ResizeObserver(halt).observe(seite);
+// Die Nachbarfolgen kommen aus der Übersicht, so stimmen sie auch, wenn später Folgen dazukommen. Nach der letzten geht es vorn weiter.
+fetch('../beispiel-uebersicht/').then((a)=>a.ok?a.text():'').then((t)=>{const alle=[...new DOMParser().parseFromString(t,'text/html').querySelectorAll('.kachel')],hier=alle.findIndex((a)=>a.dataset.nr===mehr.dataset.nr),n=alle.length;
+if(hier<0||n<2)return;
+for(const k of [-1,1,2]){const a=document.importNode(alle[(hier+k+n)%n],true);a.href=new URL(a.getAttribute('href'),new URL('../',location.href));$('.kacheln').append(a)}
+mehr.hidden=false;mark()}).catch(()=>{});
 const thema=$('#thema'),name=()=>{thema.textContent=root.dataset.theme==='dark'?'Light':'Dark'};name();
 thema.onclick=()=>{
 // Dunkel sind die Zeilenabstände größer: Die gerade gelesene Stelle bleibt trotzdem stehen.
@@ -221,8 +256,8 @@ const here=[...document.querySelectorAll('p,h2,h3,li,.bild')].find((e)=>e.getBou
 root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';name();quiet=0;
 if(here){scrollBy({top:here.getBoundingClientRect().top-y,behavior:'instant'});before=turn=scrollY}
 try{localStorage.setItem('wave-theme',root.dataset.theme)}catch{}};
-// Tippen auf das Cover führt zum Introtext.
-cover.onclick=()=>go($('.intro'));
+// Tippen auf das Cover scrollt genau bis zu seiner Unterkante.
+cover.onclick=()=>go($('.auftakt'));
 // Klick oder Tippen zeigt das nächste Bild, Wischen übernimmt der Browser.
 for(const d of document.querySelectorAll('.dias')){const n=d.children.length,z=d.parentNode.querySelector('.zaehler');
 d.addEventListener('scroll',()=>{if(z)z.textContent=Math.max(1,Math.min(n,Math.round(d.scrollLeft/(d.clientWidth+24))+1))+'/'+n},{passive:true});
