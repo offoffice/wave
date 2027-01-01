@@ -63,13 +63,15 @@ nav a[aria-current]{background:var(--an);color:var(--auf);text-shadow:none;box-s
 .w{max-width:1400px;padding-inline:40px}
 .paar{display:grid;grid-template-columns:1fr 1fr;column-gap:40px;align-items:start}
 .paar>.text{grid-area:1/1}.paar>.bild{grid-area:1/2;margin:0}
-/* Der erste Buchstabe beginnt auf der Höhe der Bildkante. */
+/* Der erste Buchstabe beginnt auf der Höhe der Bildkante. Der Kapiteltitel steht optisch in der Mitte zwischen Linie und Text. */
 .paar>.text{margin-top:-5px}
-.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:106px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
-section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bottom:40px;border-top:1px solid var(--ink)}
+.kopf>.info{grid-area:1/1/auto/-1}.kopf>h2{grid-area:2/1/auto/-1;margin:83px 0 125px}.kopf>.text{grid-area:3/1}.kopf>.bild{grid-area:3/2}
+section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
 .stueck{margin-top:96px}details{width:calc(50% - 20px)}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
-.auftakt .toc{margin:0}.auftakt .folge{margin:28px 0 0}}
+.auftakt{align-items:stretch}.auftakt>:last-child{display:flex;flex-direction:column}.auftakt .toc{margin:0}
+/* Der Knopf schließt mit der letzten Zeile des Intros ab. */
+.auftakt .folge{margin:auto 0 6px;padding-top:28px}}
 /* Mit Maus führt der ganze Titel zum Song, das Zeichen entfällt. Ohne Maus bliebe der Link unsichtbar, dort bleibt es stehen. */
 @media(min-width:900px) and (hover:hover){
 .titel{position:relative;width:fit-content}.spotify{position:absolute;inset:0;align-self:stretch;width:100%;height:100%;margin:0}.spotify::after,.spotify svg{display:none}
@@ -107,10 +109,10 @@ section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bott
 <li><a href="#kapitel-4"><b>Größere Arrangements, reiner Lärm</b><span>Straitjacket Fits, Jean-Paul Sartre Experience, The Dead C</span></a></li>
 <li><a href="#kapitel-5"><b>Seit 1990: Sampler und Schlafzimmer</b><span>Headless Chickens, The Mint Chicks, Fazerdaze</span></a></li>
 </ol>
-<div class="w folge"><a href="https://open.spotify.com/playlist/3UnRQlPYJYZTm8iml0Q71A" target="_blank" rel="noopener">wave Episode 5</a></div></div></div>
+<div class="w folge"><a href="https://open.spotify.com/playlist/3UnRQlPYJYZTm8iml0Q71A" target="_blank" rel="noopener">Listen on Spotify</a></div></div></div>
 <section id="kapitel-1"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="Bild: Punk in Dunedin und Christchurch"><figure><img src="../dunedin-sound/bilder/1.jpg" alt="Chris Knox, Dunedin um 1988" width="900" height="900" loading="lazy"><figcaption>Chris Knox, Dunedin um 1988</figcaption></figure></div></div>
-<p class="info">Chapter 1/5</p>
+<p class="info">1/5</p>
 <h2>Punk in Dunedin und Christchurch</h2>
 <div class="text"><p>Ende der Siebziger entstand auf der Südinsel Neuseelands eine eigene Punkszene, weit entfernt von London und New York. Platten gab es davon zunächst kaum. Das änderte sich 1981, als der Plattenhändler <span class="n">Roger Shepherd</span> in Christchurch das Label <i>Flying Nun</i> gründete.</p>
 <p>In Dunedin sammelte sich die Szene um die Band <span class="n">The Enemy</span> und den Sänger <span class="n">Chris Knox</span>. Aus ihr ging <span class="n">Toy Love</span> hervor (<a href="#kapitel-1-track-1">Track&nbsp;1</a>). In Christchurch spielten <span class="n">The Gordons</span> eine deutlich härtere Musik (<a href="#kapitel-1-track-2">Track&nbsp;2</a>). Die Idee zum Label entstand im Gespräch mit <span class="n">Roy Montgomery</span>, der ebenfalls einen Plattenladen leitete und mit <span class="n">The Pin Group</span> die erste Veröffentlichung lieferte (<a href="#kapitel-1-track-3">Track&nbsp;3</a>).</p>
@@ -129,7 +131,7 @@ section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bott
 </div></section>
 <section id="kapitel-2"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="3 Bilder: Vierspurgerät und kleines Budget"><figure><img src="../dunedin-sound/bilder/2.jpg" alt="The Chills, Oxford 1989" width="900" height="900" loading="lazy"><figcaption>The Chills, Oxford 1989</figcaption></figure><figure><img src="../dunedin-sound/bilder/2-1-1.jpg" alt="The Clean, London 2010" width="900" height="900" loading="lazy"><figcaption>The Clean, London 2010</figcaption></figure><figure><img src="../dunedin-sound/bilder/2-2-1.jpg" alt="Chris Knox, Dunedin um 1988" width="900" height="900" loading="lazy"><figcaption>Chris Knox, Dunedin um 1988</figcaption></figure></div><div class="zaehler" aria-hidden="true">1/3</div></div>
-<p class="info">Chapter 2/5</p>
+<p class="info">2/5</p>
 <h2>Vierspurgerät und kleines Budget</h2>
 <div class="text"><p>Die frühen Platten von <i>Flying Nun</i> entstanden mit sehr wenig Geld, viele davon auf einem Vierspurgerät. Die einfache Technik bestimmte den Klang des Labels. Amerikanische Bands wie <span class="n">Guided by Voices</span> und <span class="n">Neutral Milk Hotel</span> beriefen sich später auf diese Arbeitsweise.</p>
 <p><i>Tally Ho!</i> von <span class="n">The Clean</span> kostete nur fünfzig oder sechzig Dollar und erreichte Platz 19 der neuseeländischen Charts. Das brachte dem jungen Label Geld und Aufmerksamkeit (<a href="#kapitel-2-track-1">Track&nbsp;1</a>). <span class="n">Chris Knox</span> nahm viele der frühen Platten auf und spielte mit <span class="n">Alec Bathgate</span> selbst als <span class="n">Tall Dwarfs</span> (<a href="#kapitel-2-track-2">Track&nbsp;2</a>). Auch <span class="n">The Chills</span> gehören zu den frühen Bands des Labels (<a href="#kapitel-2-track-3">Track&nbsp;3</a>).</p>
@@ -148,7 +150,7 @@ section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bott
 </div></section>
 <section id="kapitel-3"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="2 Bilder: Der Dunedin Sound in drei Varianten"><figure><img src="../dunedin-sound/bilder/3.jpg" alt="Hamish Kilgour, Dunedin 2011" width="900" height="900" loading="lazy"><figcaption>Hamish Kilgour, Dunedin 2011</figcaption></figure><figure><img src="../dunedin-sound/bilder/3-1-1.jpg" alt="The Verlaines" width="900" height="900" loading="lazy"><figcaption>The Verlaines</figcaption></figure></div><div class="zaehler" aria-hidden="true">1/2</div></div>
-<p class="info">Chapter 3/5</p>
+<p class="info">3/5</p>
 <h2>Der Dunedin Sound in drei Varianten</h2>
 <div class="text"><p>Der Begriff Dunedin Sound geht auf das <i>Dunedin Double</i> zurück. Auf diesen zwei Platten stellte <i>Flying Nun</i> 1982 vier Bands aus der Stadt vor, darunter <span class="n">The Chills</span> und <span class="n">The Verlaines</span>. Einheitlich war die Musik nicht, auch wenn der Name das nahelegt.</p>
 <p><span class="n">The Verlaines</span> arbeiteten mit literarischen Bezügen und Wendungen aus der klassischen Musik (<a href="#kapitel-3-track-1">Track&nbsp;1</a>). <span class="n">Look Blue Go Purple</span>, eine Band aus fünf Musikerinnen, verbanden Flöte, Synthesizer und mehrstimmigen Gesang (<a href="#kapitel-3-track-2">Track&nbsp;2</a>). <span class="n">The Clean</span> verfolgten neben Popstücken auch ein ausgedehntes, monotones Dröhnen (<a href="#kapitel-3-track-3">Track&nbsp;3</a>).</p>
@@ -168,7 +170,7 @@ section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bott
 </div></section>
 <section id="kapitel-4"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="2 Bilder: Größere Arrangements, reiner Lärm"><figure><img src="../dunedin-sound/bilder/4.jpg" alt="Straitjacket Fits, 1991" width="900" height="900" loading="lazy"><figcaption>Straitjacket Fits, 1991</figcaption></figure><figure><img src="../dunedin-sound/bilder/4-3-1.jpg" alt="Wand aus Kassetten" width="900" height="900" loading="lazy"><figcaption>Wand aus Kassetten</figcaption></figure></div><div class="zaehler" aria-hidden="true">1/2</div></div>
-<p class="info">Chapter 4/5</p>
+<p class="info">4/5</p>
 <h2>Größere Arrangements, reiner Lärm</h2>
 <div class="text"><p>In der zweiten Hälfte der Achtziger entwickelten sich die Bands auseinander. Während <i>Flying Nun</i> sich großen Firmen annäherte, wurden manche Arrangements aufwendiger. Andere Gruppen spielten bewusst leise oder lösten ihre Lieder im Rauschen auf.</p>
 <p><span class="n">Straitjacket Fits</span> setzten auf zwei gegensätzliche Sänger und große Arrangements (<a href="#kapitel-4-track-1">Track&nbsp;1</a>). Die <span class="n">Jean-Paul Sartre Experience</span> spielte schlichte, ruhige Lieder und nannte sich nach Einspruch der Erben des Philosophen <span class="n">JPS Experience</span> (<a href="#kapitel-4-track-2">Track&nbsp;2</a>). <span class="n">The Dead C</span> gingen in die entgegengesetzte Richtung. Gitarrist <span class="n">Bruce Russell</span> sah die Nähe zu großen Firmen kritisch und gründete das Kassettenlabel <i>Xpressway</i> (<a href="#kapitel-4-track-3">Track&nbsp;3</a>).</p>
@@ -187,7 +189,7 @@ section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bott
 </div></section>
 <section id="kapitel-5"><div class="w">
 <div class="paar kopf"><div class="bild"><div class="dias" tabindex="0" role="group" aria-label="3 Bilder: Seit 1990: Sampler und Schlafzimmer"><figure><img src="../dunedin-sound/bilder/5.jpg" alt="Fazerdaze, Singapur 2023" width="900" height="900" loading="lazy"><figcaption>Fazerdaze, Singapur 2023</figcaption></figure><figure><img src="../dunedin-sound/bilder/5-1-1.jpg" alt="Headless Chickens, Sydney 2008" width="900" height="900" loading="lazy"><figcaption>Headless Chickens, Sydney 2008</figcaption></figure><figure><img src="../dunedin-sound/bilder/5-2-1.jpg" alt="The Mint Chicks, Auckland 2006" width="900" height="900" loading="lazy"><figcaption>The Mint Chicks, Auckland 2006</figcaption></figure></div><div class="zaehler" aria-hidden="true">1/3</div></div>
-<p class="info">Chapter 5/5</p>
+<p class="info">5/5</p>
 <h2>Seit 1990: Sampler und Schlafzimmer</h2>
 <div class="text"><p>Ab 1990 kamen Sampler und Computer hinzu. <i>Flying Nun</i> gehörte zeitweise einem Weltkonzern, bis <span class="n">Roger Shepherd</span> es 2009 mit Partnern zurückkaufte. Der Bezug zur Heimaufnahme blieb über all die Jahre erhalten.</p>
 <p><span class="n">Headless Chickens</span> aus Auckland ersetzten die typischen Gitarren durch Sampler und Computer. Mit einem ihrer Stücke erreichte das Label erstmals Platz eins in Neuseeland (<a href="#kapitel-5-track-1">Track&nbsp;1</a>). <span class="n">The Mint Chicks</span> nahmen ihr zweites Album zu Hause auf (<a href="#kapitel-5-track-2">Track&nbsp;2</a>). <span class="n">Amelia Murray</span> begann als <span class="n">Fazerdaze</span> im Schlafzimmer und arbeitete nebenbei im Laden von <i>Flying Nun</i> (<a href="#kapitel-5-track-3">Track&nbsp;3</a>).</p>
@@ -210,7 +212,7 @@ section{padding:0 0 96px}section>.w::before{content:"";display:block;margin-bott
 <nav aria-label="Chapters" data-aus><a href="#kapitel-1" aria-label="Chapter 1: Punk in Dunedin und Christchurch">1</a><a href="#kapitel-2" aria-label="Chapter 2: Vierspurgerät und kleines Budget">2</a><a href="#kapitel-3" aria-label="Chapter 3: Der Dunedin Sound in drei Varianten">3</a><a href="#kapitel-4" aria-label="Chapter 4: Größere Arrangements, reiner Lärm">4</a><a href="#kapitel-5" aria-label="Chapter 5: Seit 1990: Sampler und Schlafzimmer">5</a></nav>
 <script>{
 const $=(s)=>document.querySelector(s),root=document.documentElement,nav=$('nav'),bar=$('.oben'),cover=$('.cover'),links=[...document.querySelectorAll('nav a')],parts=[...document.querySelectorAll('section')],seite=$('.seite'),mehr=$('.mehr'),dunkel=$('.dunkel');
-let offen=false,touch=false,rast,before=scrollY,turn=before,down=false,still=0,quiet=0,run=0;
+let offen=false,sperre=0,faengt=false,touch=false,rast,before=scrollY,turn=before,down=false,still=0,quiet=0,run=0;
 // Ende der eigentlichen Seite und der Weg, den die Kacheln darüber gleiten.
 const ende=()=>Math.max(0,seite.offsetHeight-innerHeight),weg=()=>Math.min(mehr.offsetHeight,innerHeight);
 // „More Episodes“ liegt frei auf der Seite. Stünde dort Text oder Bild, rückt die Seite beim Gleiten so weit mit hoch, bis die Zeile in eine Lücke fällt.
@@ -227,19 +229,23 @@ const y=Math.max(0,Math.min(scrollY,root.scrollHeight-innerHeight)),now=performa
 const drueber=y-ende();nav.toggleAttribute('data-aus',onCover||drueber>-2);
 dunkel.style.opacity=weg()?Math.max(0,Math.min(1,drueber/weg()))*.2:0;
 seite.style.top=Math.min(0,innerHeight-seite.offsetHeight)-zug(drueber)+'px';
-clearTimeout(rast);if(drueber>0)rast=setTimeout(einrasten,120);else offen=false;
+clearTimeout(rast);if(drueber>0){if(weg()&&!touch&&!sperre&&(offen?drueber<weg()-20:drueber>20))einrasten();else rast=setTimeout(einrasten,60)}else offen=false;
+fangen(drueber>-innerHeight);
 bar.toggleAttribute('data-cover',onCover);
 // Die obere Leiste steht ganz oben auf dem Cover, danach kommt sie nur, wenn von Hand hochgescrollt wird.
 // Erst nach einem deutlichen Stück in eine Richtung, und nicht, wenn nur der Browser seine eigenen Leisten bewegt.
 if(y!==before&&y>before!==down){down=y>before;turn=before}
 if(now<still)turn=y;
-if(y<5)bar.removeAttribute('data-aus');else if(now<quiet)bar.setAttribute('data-aus','');else if(Math.abs(y-turn)>(down?10:36))bar.toggleAttribute('data-aus',down);
+if(y<5||drueber>=weg()-2)bar.removeAttribute('data-aus');else if(now<quiet)bar.setAttribute('data-aus','');else if(Math.abs(y-turn)>(down?10:36))bar.toggleAttribute('data-aus',down);
 before=y;
 let k=-1;parts.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*0.4)k=i});links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
-// Ein kleiner Zug genügt: Dann gleiten die Kacheln von selbst ganz heraus, beim Zurückscrollen ganz hinein.
-const einrasten=()=>{const w=weg(),d=scrollY-ende();if(touch||!w||d<=1)return;if(d>=w-1){offen=true;return}
+// Ein kleiner Zug genügt: Dann gleiten die Kacheln sofort ganz heraus, beim Zurückscrollen ganz hinein.
+const einrasten=()=>{const w=weg(),d=scrollY-ende();if(touch||sperre||!w||d<=1)return;if(d>=w-1){offen=true;return}
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-offen=offen?d>w*.9:d>w*.1;fahre(ende()+(offen?w:0),520)};
+offen=offen?d>=w-20:d>20;sperre=performance.now()+480;setTimeout(()=>{sperre=0;mark()},480);fahre(ende()+(offen?w:0),300)};
+// Solange sie gleiten, schluckt die Seite den Nachlauf von Mausrad und Trackpad. Nur am Ende der Seite, sonst bliebe das Scrollen nicht flüssig.
+const schlucken=(e)=>{if(sperre)e.preventDefault()};
+const fangen=(an)=>{if(an===faengt)return;faengt=an;if(an)addEventListener('wheel',schlucken,{passive:false});else removeEventListener('wheel',schlucken)};
 addEventListener('scroll',mark,{passive:true});addEventListener('resize',()=>{still=performance.now()+300;halt()});
 // Teleport: weite Wege überspringen, nur das letzte Stück sichtbar scrollen.
 const fahre=(to,ms)=>{const from=scrollY,t0=performance.now(),me=++run;const step=()=>{if(me!==run)return;const p=Math.min(1,(performance.now()-t0)/ms);scrollTo({top:from+(to-from)*(1-(1-p)**4),behavior:'instant'});if(p<1)requestAnimationFrame(step);else run++};step();
@@ -252,7 +258,7 @@ if(matchMedia('(prefers-reduced-motion:reduce)').matches)return scrollTo({top:to
 if(Math.abs(way)>near)scrollTo({top:to-Math.sign(way)*near,behavior:'instant'});
 fahre(to,600)};
 // Wer selbst scrollt, unterbricht die Fahrt.
-for(const e of ['wheel','touchstart'])addEventListener(e,()=>{run++;quiet=0},{passive:true});
+for(const e of ['wheel','touchstart'])addEventListener(e,()=>{if(!sperre){run++;quiet=0}},{passive:true});
 addEventListener('touchstart',()=>{touch=true},{passive:true});for(const e of ['touchend','touchcancel'])addEventListener(e,(v)=>{touch=v.touches.length>0;mark()},{passive:true});
 for(const a of document.querySelectorAll('a[href^="#"]'))a.onclick=(e)=>{e.preventDefault();history.replaceState(null,'',a.hash);go($(a.hash))};
 $('#top').onclick=()=>go();
