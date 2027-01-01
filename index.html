@@ -4,33 +4,41 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#628a91">
 <style>
-:root{color-scheme:only light}
-body{margin:0;background:#fff}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(300px,32vw),1fr))}
-@media(max-width:700px){main{grid-template-columns:1fr 1fr}}
-main{overflow:hidden}a,img{display:block}a{margin:0 -1px -1px 0}img{width:100%;height:auto;aspect-ratio:1}
+:root{color-scheme:only light;--max:50px}
+body{margin:0;background:#fff;-webkit-text-size-adjust:100%;text-size-adjust:100%}main{display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+@media(min-width:1200px){:root{--max:40px}main{grid-template-columns:repeat(3,1fr)}}
+.kachel{display:block;container-type:inline-size;min-width:0;aspect-ratio:1;margin:0 -1px -1px 0;color:#1d1d1b;text-decoration:none}
+.kachel .c{position:relative;display:block;height:100%;font:min(var(--max),11.08cqw)/.9925 "Times New Roman",Times,serif;letter-spacing:.02em}
+.kachel .k,.kachel .t{position:absolute;left:5.83cqw}.kachel .k{top:4.17cqw;right:5.83cqw;display:flex;justify-content:space-between}.kachel .k>:last-child{margin-right:-.02em}
+.kachel .t{bottom:8.83cqw;max-width:min(8em,88.4cqw)}.kachel em{display:inline-block}
+.kachel .c{transition:background-color .2s}@media(hover:hover){.kachel:hover .c{background-color:rgb(255 255 255/.1)}}
 a:focus-visible{outline:3px solid #000;outline-offset:-3px}
 </style></head><body>
 <main>
-<a href="berliner-strassenrap/"><img src="cover/1.jpg" alt="WAVE 1: Berliner Straßenrap" width="1200" height="1200"></a>
-<a href="strassenrap-frankfurt-offenbach/"><img src="cover/2.jpg" alt="WAVE 2: Straßenrap aus Frankfurt und Offenbach" width="1200" height="1200"></a>
-<a href="frauen-im-deutschrap/"><img src="cover/3.jpg" alt="WAVE 3: Frauen im Deutschrap" width="1200" height="1200"></a>
-<a href="ethio-jazz/"><img src="cover/4.jpg" alt="WAVE 4: Ethio-Jazz und Swinging Addis" width="1200" height="1200"></a>
-<a href="dunedin-sound/"><img src="cover/5.jpg" alt="WAVE 5: Dunedin Sound und Flying Nun" width="1200" height="1200"></a>
-<a href="connan-mockasin/"><img src="cover/6.jpg" alt="WAVE 6: Verbogener Soul-Pop anhand von Connan Mockasin" width="1200" height="1200"></a>
-<a href="jai-paul/"><img src="cover/7.jpg" alt="WAVE 7: Londoner R&amp;B anhand von Jai Paul" width="1200" height="1200"></a>
-<a href="asian-underground-london/"><img src="cover/8.jpg" alt="WAVE 8: Asian Underground aus London" width="1200" height="1200"></a>
-<a href="jungle/"><img src="cover/9.jpg" alt="WAVE 9: Jungle und früher Drum and Bass" width="1200" height="1200"></a>
-<a href="chicago-house/"><img src="cover/10.jpg" alt="WAVE 10: Chicago House und Acid" width="1200" height="1200"></a>
-<a href="french-house/"><img src="cover/11.jpg" alt="WAVE 11: French House anhand von Daft Punk" width="1200" height="1200"></a>
-<a href="detroit-techno/"><img src="cover/12.jpg" alt="WAVE 12: Detroit Techno" width="1200" height="1200"></a>
-<a href="techno-aus-dem-takt/"><img src="cover/13.jpg" alt="WAVE 13: Techno mit gebrochenen Rhythmen" width="1200" height="1200"></a>
-<a href="beten-mit-bassdrum/"><img src="cover/14.jpg" alt="WAVE 14: Spiritualität in der elektronischen Tanzmusik" width="1200" height="1200"></a>
-<a href="kaputtes-spielzeug/"><img src="cover/15.jpg" alt="WAVE 15: Experimental Pop mit einfachen Mitteln" width="1200" height="1200"></a>
+<a class="kachel" data-nr="1" href="berliner-strassenrap/" style="background:#628a91" aria-label="WAVE 1: Berliner Straßenrap"><span class="c"><span class="k"><span>wave</span><span>1</span></span><span class="t">Berliner Straßenrap</span></span></a>
+<a class="kachel" data-nr="2" href="strassenrap-frankfurt-offenbach/" style="background:#c3a493" aria-label="WAVE 2: Straßenrap aus Frankfurt und Offenbach"><span class="c"><span class="k"><span>wave</span><span>2</span></span><span class="t">Straßenrap aus Frankfurt und Offenbach</span></span></a>
+<a class="kachel" data-nr="3" href="frauen-im-deutschrap/" style="background:#c2a6b1" aria-label="WAVE 3: Frauen im Deutschrap"><span class="c"><span class="k"><span>wave</span><span>3</span></span><span class="t">Frauen im Deutschrap</span></span></a>
+<a class="kachel" data-nr="4" href="ethio-jazz/" style="background:#64585c" aria-label="WAVE 4: Ethio-Jazz und Swinging Addis"><span class="c"><span class="k"><span>wave</span><span>4</span></span><span class="t">Ethio-Jazz und Swinging Addis</span></span></a>
+<a class="kachel" data-nr="5" href="dunedin-sound/" style="background:#646765" aria-label="WAVE 5: Dunedin Sound und Flying Nun"><span class="c"><span class="k"><span>wave</span><span>5</span></span><span class="t">Dunedin Sound und <em>Flying Nun</em></span></span></a>
+<a class="kachel" data-nr="6" href="connan-mockasin/" style="background:#656442" aria-label="WAVE 6: Verbogener Soul-Pop anhand von Connan Mockasin"><span class="c"><span class="k"><span>wave</span><span>6</span></span><span class="t">Verbogener Soul-Pop anhand von <em>Connan Mockasin</em></span></span></a>
+<a class="kachel" data-nr="7" href="jai-paul/" style="background:#c7c17c" aria-label="WAVE 7: Londoner R&amp;B anhand von Jai Paul"><span class="c"><span class="k"><span>wave</span><span>7</span></span><span class="t">Londoner R&amp;B anhand von <em>Jai Paul</em></span></span></a>
+<a class="kachel" data-nr="8" href="asian-underground-london/" style="background:#c3c9d5" aria-label="WAVE 8: Asian Underground aus London"><span class="c"><span class="k"><span>wave</span><span>8</span></span><span class="t"><em>Asian Underground</em> aus London</span></span></a>
+<a class="kachel" data-nr="9" href="jungle/" style="background:#c1c1e1" aria-label="WAVE 9: Jungle und früher Drum and Bass"><span class="c"><span class="k"><span>wave</span><span>9</span></span><span class="t">Jungle und früher Drum and Bass</span></span></a>
+<a class="kachel" data-nr="10" href="chicago-house/" style="background:#66666b" aria-label="WAVE 10: Chicago House und Acid"><span class="c"><span class="k"><span>wave</span><span>10</span></span><span class="t">Chicago House und Acid</span></span></a>
+<a class="kachel" data-nr="11" href="french-house/" style="background:#8cbf5f" aria-label="WAVE 11: French House anhand von Daft Punk"><span class="c"><span class="k"><span>wave</span><span>11</span></span><span class="t">French House anhand von <em>Daft Punk</em></span></span></a>
+<a class="kachel" data-nr="12" href="detroit-techno/" style="background:#985953" aria-label="WAVE 12: Detroit Techno"><span class="c"><span class="k"><span>wave</span><span>12</span></span><span class="t">Detroit Techno</span></span></a>
+<a class="kachel" data-nr="13" href="techno-aus-dem-takt/" style="background:#a96484" aria-label="WAVE 13: Techno mit gebrochenen Rhythmen"><span class="c"><span class="k"><span>wave</span><span>13</span></span><span class="t">Techno mit gebrochenen Rhythmen</span></span></a>
+<a class="kachel" data-nr="14" href="beten-mit-bassdrum/" style="background:#628a91" aria-label="WAVE 14: Spiritualität in der elektronischen Tanzmusik"><span class="c"><span class="k"><span>wave</span><span>14</span></span><span class="t">Spiritualität in der elektronischen Tanzmusik</span></span></a>
+<a class="kachel" data-nr="15" href="kaputtes-spielzeug/" style="background:#c3a493" aria-label="WAVE 15: Experimental Pop mit einfachen Mitteln"><span class="c"><span class="k"><span>wave</span><span>15</span></span><span class="t">Experimental Pop mit einfachen Mitteln</span></span></a>
 </main>
 <script>
 // Wer aus einem Paper zurückkommt, landet an der verlassenen Stelle.
-try{const k='wave-stelle',merken=()=>sessionStorage.setItem(k,scrollY);history.scrollRestoration='manual';scrollTo(0,Number(sessionStorage.getItem(k))||0);
-addEventListener('pagehide',merken);addEventListener('click',merken,true)}catch{}
+try{const k='wave-stelle',stelle=Number(sessionStorage.getItem(k))||0,hin=()=>{if(!bewegt&&Math.abs(scrollY-stelle)>1)scrollTo(0,stelle)},merken=()=>{if(bewegt||scrollY)sessionStorage.setItem(k,scrollY)};let bewegt=false;
+history.scrollRestoration='manual';hin();
+// Manche Browser setzen die Stelle beim Laden noch einmal zurück, solange niemand selbst gescrollt hat, gilt die gemerkte.
+addEventListener('load',()=>{hin();requestAnimationFrame(hin)});
+for(const e of ['wheel','touchstart','keydown','pointerdown'])addEventListener(e,()=>{bewegt=true},{passive:true});
+let t;addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(merken,100)},{passive:true});addEventListener('pagehide',merken);addEventListener('click',merken,true)}catch{}
 // Am Handy öffnet der Link von selbst die Spotify-App. Am Rechner erst die App versuchen; meldet sie sich nicht, bleibt der neue Tab.
 if(matchMedia('(hover:hover) and (pointer:fine)').matches)for(const a of document.querySelectorAll('a[target]'))a.onclick=(e)=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
 let there=false;const seen=()=>{there=true};addEventListener('blur',seen,{once:true});location.href='spotify:playlist:'+a.href.split('/').at(-1).split('?')[0];
