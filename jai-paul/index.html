@@ -37,7 +37,7 @@ a{color:inherit;text-underline-offset:3px}a:focus-visible,summary:focus-visible{
 section{padding-bottom:64px}
 /* 25 unter der Bildunterschrift sieht aus wie 24 zwischen Interpret und Text, die Schriften sitzen verschieden in der Zeile. */
 .bild{position:relative;container-type:inline-size;width:100%;margin:0 0 25px}.bild img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-/* Hoch- und Querformate bleiben unbeschnitten: hoch links, quer oben, die lange Seite füllt das Quadrat. */
+/* Bis 10 % neben dem Quadrat füllt ein Bild das Quadrat, darüber bleibt es unbeschnitten: hoch links, quer oben, die lange Seite füllt das Quadrat. */
 .quer img{aspect-ratio:auto}.hoch img{width:auto;max-width:100%;height:100cqw;aspect-ratio:auto}
 /* Alle Bilder liegen in derselben Zelle, sichtbar ist nur eines: harter Schnitt, und die Seite darunter springt nicht. */
 .dias{display:grid;align-items:start}.dias figure{grid-area:1/1;position:relative;min-width:0}.dias figure:not(.an){visibility:hidden}
