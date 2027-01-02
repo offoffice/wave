@@ -40,7 +40,7 @@ section{padding-bottom:64px}
 /* Bis 10 % neben dem Quadrat füllt ein Bild das Quadrat, darüber bleibt es unbeschnitten: hoch links, quer oben, die lange Seite füllt das Quadrat. */
 .quer img{aspect-ratio:auto}.hoch img{width:auto;max-width:100%;height:100cqw;aspect-ratio:auto}
 /* Alle Bilder liegen in derselben Zelle, sichtbar ist nur eines: harter Schnitt, und die Seite darunter springt nicht. */
-.weiss img{outline:.5px solid #cdcdcd;outline-offset:-.5px}:root[data-theme=dark] .weiss img{outline:0}
+.weiss img{outline:.5px solid #000;outline-offset:-.5px}:root[data-theme=dark] .weiss img{outline:0}
 .dias{display:grid;align-items:start}.dias figure{grid-area:1/1;position:relative;min-width:0}.dias figure:not(.an){visibility:hidden}
 .dias[tabindex]{cursor:pointer;touch-action:pan-y pinch-zoom;-webkit-tap-highlight-color:transparent}.dias:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 figcaption,.zaehler{color:var(--grau);font-size:13px;line-height:calc(1.3 + var(--luft))}figcaption{padding:8px 48px 0 0}
