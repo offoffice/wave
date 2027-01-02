@@ -45,7 +45,7 @@ section{padding-bottom:64px}
 .dias[tabindex]{cursor:pointer;touch-action:pan-y pinch-zoom;-webkit-tap-highlight-color:transparent}.dias:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 figcaption,.zaehler{color:var(--grau);font-size:13px;line-height:calc(1.3 + var(--luft))}figcaption{padding:8px 48px 0 0}
 .zaehler{position:absolute;right:0;bottom:0;font-variant-numeric:tabular-nums}
-details{margin-top:28px;color:var(--grau)}summary{width:fit-content;padding:12px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}details ul{padding-left:20px}details li{padding:4px 0}details p{margin-top:12px;overflow-wrap:anywhere}
+details{margin-top:12px;padding-bottom:12px;border-bottom:1px solid var(--ink);color:var(--grau)}summary{width:fit-content;padding:12px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}details ul{padding-left:20px}details li{padding:4px 0}details p{margin-top:12px;overflow-wrap:anywhere}
 nav,.oben{position:fixed;z-index:1;inset:auto 0 calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:6px;padding-inline:12px;pointer-events:none;transition:opacity .25s,transform .4s cubic-bezier(.3,0,.2,1),visibility .4s}
 nav[data-aus]{opacity:0;visibility:hidden}
 .oben{inset:calc(12px + env(safe-area-inset-top)) 0 auto;justify-content:flex-start;gap:9px}
@@ -69,7 +69,7 @@ section,.stueck{scroll-margin-top:20px}
 .paar>.text{margin-top:-5px}
 .kopf>h2{grid-area:1/1/auto/-1;margin:105px 0 125px}.kopf>.text{grid-area:2/1}.kopf>.bild{grid-area:2/2}
 section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";display:block;margin-bottom:18px;border-top:1px solid var(--ink)}
-.stueck{margin-top:96px;scroll-margin-top:24px}details{width:calc(50% - 20px)}
+.stueck{margin-top:96px;scroll-margin-top:24px}
 .auftakt{max-width:1400px;margin-inline:auto;padding:72px 40px}.auftakt .w{max-width:none;margin:0;padding:0}
 .auftakt{align-items:stretch}.auftakt>:last-child{display:flex;flex-direction:column}.auftakt .toc{margin:0}
 /* Der Knopf schließt mit der letzten Zeile des Intros ab. */
@@ -96,8 +96,6 @@ section{padding:0 0 96px;scroll-margin-top:0}section>.w::before{content:"";displ
 .kachel .c{transition:background-color .2s}@media(hover:hover){.kachel:hover .c{background-color:rgb(255 255 255/.1)}}
 .mehr .k,.mehr .t{left:var(--rand)}.mehr .k{right:var(--rand)}
 @media(prefers-reduced-motion:reduce){nav,.oben{transition:opacity .3s,visibility .3s}.oben[data-aus]{transform:none;opacity:0}}
-/* Muster Credits */
-.text>details{width:auto;margin-top:12px;padding-bottom:12px;border-bottom:1px solid var(--ink)}
 </style></head><body>
 <div class="oben" data-cover><a href="../">All Episodes</a><button type="button" id="top" aria-label="Zum Anfang von Episode 14"><span class="schmal">Episode 14</span><span class="breit">#14 Spiritualität in der elektronischen Tanzmusik</span></button><button type="button" id="thema">Dark</button></div>
 <main class="seite">
